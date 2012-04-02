@@ -43,7 +43,7 @@ Then create the second one, name it **strings.en.po** and add these values to it
     msgid "Create a new Employee"
     msgstr "Create a new Employee"
 
-Almost done.  No create a view file that references the texts in the translation files:
+Almost done.  Now create a view file that references the texts in the translation files:
 
     {% trans "firstname" %} {% trans "lastname" %}
     {% trans "List of Employees"%}
