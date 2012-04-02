@@ -71,4 +71,4 @@ Final step: Set the language in the view
         {redirect, [{action, "index"}]}.
 
 Should you use cb_admin in your application, then you can make use of the "Lang Center" section of cb_admin.
-It offers automatic translations int many languages at once.  It might not always be the 100% correct (Google-)translation but at least it get you started.
+It offers automatic translations into many languages at once.  It might not always be the 100% correct (Google-)translation but at least it get you started.
