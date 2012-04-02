@@ -8,3 +8,4 @@ The following Erlang libraries aren't included with Chicago Boss, but have been 
 * [jerome](/evanmiller/jerome) - for converting rich-text (Textile, HTML, RTF)
 * [meck](/eproxus/meck) - test mocking (compatible with unit)
 * [xmlrpc](/etnt/xmlrpc) - XMLRPC, easy to use
+* [hello](/travelping/hello) - JSON-RPC client/server library
