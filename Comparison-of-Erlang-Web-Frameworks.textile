@@ -63,10 +63,10 @@ h2. Maturity
 
 ||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
 |\7.PROJECT|
-|# Code commits|"~30":http://github.com/davebryson/beepbeep/commits/master|"~200":http://github.com/evanmiller/ChicagoBoss/commits/master|"~300":http://bitbucket.org/etc/erlang-web/|"~200":http://github.com/yariv/erlyweb/commits/master|"~400":http://github.com/rklophaus/nitrogen/commits/master|"~2000":http://code.google.com/p/zotonic/|
-|# List subscribers|?|"~80":http://groups.google.com/group/chicagoboss|?|"~350":http://groups.google.com/group/erlyweb|"~400":http://groups.google.com/group/nitrogenweb|"~150":http://groups.google.com/group/zotonic-users|
-|Bug tracker?|no|"yes":/projects/chicagoboss/issues|"yes":http://sourceforge.net/tracker/?group_id=231549|"yes":http://code.google.com/p/erlyweb/issues/list|?|"yes":http://code.google.com/p/zotonic/issues/list|
+|# Code commits|"~30":http://github.com/davebryson/beepbeep/commits/master|"~200":http://github.com/evanmiller/ChicagoBoss/commits/master|"~300":http://bitbucket.org/etc/erlang-web/|"~200":http://github.com/yariv/erlyweb/commits/master|"~400":http://github.com/rklophaus/nitrogen/commits/master|"~2400":https://github.com/zotonic/zotonic|
+|# List subscribers|?|"~80":http://groups.google.com/group/chicagoboss|?|"~350":http://groups.google.com/group/erlyweb|"~400":http://groups.google.com/group/nitrogenweb|"~225":http://groups.google.com/group/zotonic-users|
+|Bug tracker?|no|"yes":/projects/chicagoboss/issues|"yes":http://sourceforge.net/tracker/?group_id=231549|"yes":http://code.google.com/p/erlyweb/issues/list|?|"yes":https://github.com/zotonic/zotonic/issues|
 |\7.HISTORY|
 |First release |2009|2010|2008|2006|2008|2009|
-|Latest release|2009|2011|2009|2008|2010|2011|
-|Newest version|?   |[[Download|0.5.3]]|"1.4.1":http://www.erlang-web.org/download.html|"0.7.1":http://www.erlyweb.org/|"2.0.4":http://nitrogenproject.com/downloads|"0.7.0":http://zotonic.com/download|
+|Latest release|2009|2011|2009|2008|2010|2012|
+|Newest version|?   |[[Download|0.5.3]]|"1.4.1":http://www.erlang-web.org/download.html|"0.7.1":http://www.erlyweb.org/|"2.0.4":http://nitrogenproject.com/downloads|"0.7.5":http://zotonic.com/download|
