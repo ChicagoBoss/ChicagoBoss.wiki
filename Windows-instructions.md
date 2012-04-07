@@ -1,38 +1,55 @@
-### Overview for newbs
-Git is source control tool used to pull the latest Rebar and ChicagoBoss source code. Rebar is a build tool used by ChicagoBoss.
-### Windows Instructions
-Download Erlang Windows Install from http://www.erlang.org/download.html
+#  Overview
 
-Install Erlang and add erlang BIN directory to your path
+1. Install Erlang and git. 
+2. Use git to get ChicagoBoss code. 
+3. Use rebar to build ChicagoBoss and its dependencies.
 
-Download and install Git from http://code.google.com/p/msysgit/downloads/list
+A few definitions:
 
-Using command line git or GUI git, clone the latest ChicagoBoss source code:
+* **git** is source control tool, which happens to be used at GitHub
+* **rebar** is a build tool used by ChicagoBoss and many other Erlang projects.
 
-`git clone git://github.com/evanmiller/ChicagoBoss.git`
+# Detailed Instructions
 
-`cd chicagoboss`
+## Install Erlang & git
 
-`windows-make.bat` or `windows-make.bat all` it's a same thing
+* Download [Erlang for Windows](http://www.erlang.org/download.html)
+* Install Erlang
+* Add the directory of the Erlang binary to your path ([instructions](http://www.windowsitpro.com/article/configuration/how-can-i-add-a-new-folder-to-my-system-path-))
+* [Download and install git](http://code.google.com/p/msysgit/downloads/list)
 
-`windows-make.bat app PROJECT=helloworld` to create an empty helloworld project
+## Clone and build ChicagoBoss
+
+```bash
+git clone git://github.com/evanmiller/ChicagoBoss.git`
+cd chicagoboss
+windows-make.bat # (windows-make.bat all` it's the same thing
+```
+Note: `windows-make.bat` and `windows-make.bat all` are the same thing
+
+### Start your first project
+
+To create a new `helloworld` project, type:
+
+`windows-make.bat app PROJECT=helloworld`
 
 `cd ..\helloworld`
 
-`start-server.bat` replaces ./init-dev.sh on Windows, a Windows Erlang window will open where you can type all ChicagoBoss commands. 
+# Windows-specific notes
 
-In the command prompt, `rebar compile` works due to the rebar.cmd in the helloworld and ChicagoBoss directory.
+`start-server.bat` replaces `./init-dev.sh` on Windows, a Windows Erlang window will open where you can type all ChicagoBoss commands. 
+
+In the command prompt, `rebar compile` works due to the `rebar.cmd` in the `helloworld` and ChicagoBoss directory.
 
 
-### Latest Rebar 
+# Latest Rebar 
+
 It is recommended to use the latest rebar and rebar.cmd with ChicagoBoss:
 
-`git clone git://github.com/basho/rebar.git`
-
-`cd rebar`
-
-`bootstrap.bat`
-
-`copy rebar ..\chicagoboss`
-
-`copy rebar.cmd ..\chicagoboss`
+```
+git clone git://github.com/basho/rebar.git
+cd rebar
+bootstrap.bat
+copy rebar ..\chicagoboss
+copy rebar.cmd ..\chicagoboss
+```
