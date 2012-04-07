@@ -23,7 +23,7 @@ A few definitions:
 ```bash
 git clone git://github.com/evanmiller/ChicagoBoss.git
 cd chicagoboss
-windows-make.bat # equivalent to "windows-make.bat all"
+windows-make.bat
 ```
 Note: `windows-make.bat` and `windows-make.bat all` are the same thing
 
