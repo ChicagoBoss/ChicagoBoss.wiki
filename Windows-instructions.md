@@ -21,9 +21,9 @@ A few definitions:
 ## Clone and build ChicagoBoss
 
 ```bash
-git clone git://github.com/evanmiller/ChicagoBoss.git`
+git clone git://github.com/evanmiller/ChicagoBoss.git
 cd chicagoboss
-windows-make.bat # (windows-make.bat all` it's the same thing
+windows-make.bat # equivalent to "windows-make.bat all"
 ```
 Note: `windows-make.bat` and `windows-make.bat all` are the same thing
 
