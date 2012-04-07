@@ -22,6 +22,8 @@ h3. Develop
 
 h3. Deploy
 * [[Deploy]]
+* [[Boss on ARM]]
+* "Boss on Heroku":https://github.com/vorn/ChicagoBoss-on-Heroku
 
 h3. Community
 * "Mailing List":http://groups.google.com/group/chicagoboss
