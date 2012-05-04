@@ -24,7 +24,7 @@ The content of the file **strings.de.po** is fairly simple and straight forward:
     msgstr "Liste aller Angestellten"
     
     msgid "Create a new Employee"
-    msgstr "Neuen Angestellten erstellen"
+    msgstr "Neuen Angestellten anlegen"
 
 Then create the second one, name it **strings.en.po** and add these values to it:
 
