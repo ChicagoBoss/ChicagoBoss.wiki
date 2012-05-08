@@ -937,9 +937,7 @@ logout('GET', []) ->
     Voter = voter:new(id, Req:post_param("first_name"), Req:post_param("last_name"),
         Req:post_param("address"), Req:post_param("notes"), WardBoss:id()),
 </pre>
-
 <p>To:</p>
-
 <pre>
     Voter = voter:new(id, Req:post_param("first_name"), Req:post_param("last_name"),
         Req:post_param("address"), Req:post_param("notes"), WardBoss:id(), erlang:now()),
@@ -1037,12 +1035,12 @@ rss('GET', []) ->
 <p><em>Mac/Linux:</em></p>
 
 <pre>
-    wget http://fallabs.com/tokyocabinet/tokyocabinet-1.4.47.tar.gz</br />
-    tar xzf tokyocabinet-1.4.47.tar.gz</br />
-    cd tokyocabinet-1.4.47</br />
-    ./configure</br />
-    make</br />
-    sudo make install</br />
+    wget http://fallabs.com/tokyocabinet/tokyocabinet-1.4.47.tar.gz
+    tar xzf tokyocabinet-1.4.47.tar.gz
+    cd tokyocabinet-1.4.47
+    ./configure
+    make
+    sudo make install
 </pre>
 
 <a name="download-tyrant"></a>
@@ -1053,19 +1051,19 @@ rss('GET', []) ->
 <p><em>Mac and Linux:</em></p>
 
 <pre>
-    wget http://fallabs.com/tokyotyrant/tokyotyrant-1.1.41.tar.gz<br />
-    tar xzf tokyotyrant-1.1.41.tar.gz<br />
-    cd tokyotyrant-1.1.41<br />
-    ./configure<br />
-    make<br />
-    sudo make install<br />
+    wget http://fallabs.com/tokyotyrant/tokyotyrant-1.1.41.tar.gz
+    tar xzf tokyotyrant-1.1.41.tar.gz
+    cd tokyotyrant-1.1.41
+    ./configure
+    make
+    sudo make install
 </pre>
 
 <p>If everything went smoothly, Tokyo Tyrant is now installed on your system. To get it up and running in your home directory, just do</p>
 
 <pre>
-   cd ~<br />
-    ttserver -log ttserver.log boss-test.tct
+   cd ~
+   ttserver -log ttserver.log boss-test.tct
 </pre>
 
 <p>That will create a table database called <span class="code">boss-test.tct</span> right in your home directory, along with a log file called <span class="code">ttserver.log</span>. You can stop the database at any time with Control-C. This setup will work fine for now, but if you're planning to do serious development, you will want Tokyo Tyrant running as a daemon under its own username with files in its own directory. The following section will explain how to do that.</p>
