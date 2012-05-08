@@ -423,7 +423,7 @@ cd cb_admin
 <p>Click the button labeled "+ New voter" and fill out some dummy values, and then click "Create voter." It should show you a page like this:</p>
 
 <div class="figure">
-<img src="images/boss-guide-new-voter.png" style="border: 1px solid black;" />
+<img src="http://www.evanmiller.org/images/boss-guide-new-voter.png" style="border: 1px solid black;" />
 </div>
 
 <p>Click "Back to the voter list" and repeat until you have two or three voters in the database.</p>
