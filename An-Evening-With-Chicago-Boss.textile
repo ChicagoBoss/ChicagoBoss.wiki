@@ -72,22 +72,22 @@ su -c 'yum install erlang'
 
 <p><em>Mac:</em></p>
 
-<p>Using <a href="http://www.macports.org/">MacPorts</a> (using the <code>+ssl</code> option), or:</p>
-
-<pre>
-wget http://www.erlang.org/download/otp_src_R15B.tar.gz
-tar xzf otp_src_R15B.tar.gz
-cd otp_src_R15B
-./configure
-make
-sudo make install
-</pre>
-
 <p>Using <a href="http://mxcl.github.com/homebrew/">Homebrew</a>:</p>
 
 <pre>
 brew install erlang
 </pre>
+
+<p>Using <a href="http://www.macports.org/">MacPorts</a> (with the <code>+ssl</code> option),:</p>
+
+<pre>
+port install erlang +ssl
+</pre>
+
+<p>From source:</p>
+
+There are several configurations to install from source on mac. It's probably best to read through the instructions available on the Basho page: <a href="http://wiki.basho.com/Installing-Erlang.html">Installing Erlang</a> especially for those on 10.7
+
 
 <p><em>Windows:</em></p>
 
