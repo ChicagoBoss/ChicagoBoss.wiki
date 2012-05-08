@@ -130,7 +130,7 @@ cd ../evening
 
 index('GET', []) ->
     {output, "<strong>Hello World!</strong>"}.
-</p>
+</pre>
 
 <p>After you save the controller, run ./rebar compile and open http://localhost:8001/greeting/index</p>
 
