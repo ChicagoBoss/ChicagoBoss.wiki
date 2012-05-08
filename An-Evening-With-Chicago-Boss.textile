@@ -334,7 +334,7 @@ cd cb_admin
 [{boss, [
     {path, "../ChicagoBoss"},
     {vm_cookie, "abc123"},
-    {applications, [evening]},
+    {applications, [evening, cb_admin]},
     {db_host, "localhost"},
     {db_port, 1978},
     {db_adapter, mock},
