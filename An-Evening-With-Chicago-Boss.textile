@@ -1,10 +1,6 @@
 <h1>An Evening With Chicago Boss</h1>
 
-<p>By <a href="/">Evan Miller</a></p>
-
-<p><em>DRAFT: September 7, 2010</em> (<a href="#changes">changes</a>)</p>
-
-<p><strong>11/5/2011 NOTE: The following tutorial is out of date. Please contact me if you are interested in making a new tutorial for the 0.6.x series. -EMM</strong></p>
+<p>By <a href="http://www.evanmiller.org/">Evan Miller</a></p>
 
 <h2>Part I. Introduction</h2>
 
@@ -16,7 +12,7 @@
 
 <p>Chicago Boss gives you a high-performance database that scales, an advanced ORM, fast Django templates, clean pattern-matching controllers, automatic code reloading, auto-generated documentation for your models, a clunky but very useful admin interface, and an innovative functional test framework, all right out of the box. If you choose to use Boss, your development cycles will be fast, your code will be clean, and your servers will be grateful.</p>
 
-<p>If you're new to Erlang and curious about what makes Chicago Boss fast, check out <a href="chicago-boss-secret.html">Chicago Boss's Big Secret</a>. If you don't care about whys and just want to get behind the wheel, read on. If you have any questions or find any errors, feel free to <a href="http://groups.google.com/group/chicagoboss">check out the mailing list</a> or just send me an email personally, emmiller@gmail.com.</p>
+<p>If you're new to Erlang and curious about what makes Chicago Boss fast, check out <a href="http://www.evanmiller.org/chicago-boss-secret.html">Chicago Boss's Big Secret</a>. If you don't care about whys and just want to get behind the wheel, read on. If you have any questions or find any errors, feel free to <a href="http://groups.google.com/group/chicagoboss">check out the mailing list</a> or just send me an email personally, emmiller@gmail.com.</p>
 
 <p>Let's get started!</p>
 
@@ -64,201 +60,250 @@
 
 <p>Chapter 2 of the Armstrong book explains how to download and install Erlang. Here's the gist of it:</p>
 
-<p><em>Linux:</em></p>
+<p><em>Linux (Debian/Ubuntu):</em></p>
 
-<div class="terminal">
+<pre>
 sudo apt-get install erlang
-</div>
+</pre>
+<p>or (RedHat, CentOS, Fedora):</p>
+<pre>
+su -c 'yum install erlang'
+</pre>
 
 <p><em>Mac:</em></p>
 
 <p>Use <a href="http://www.macports.org/">MacPorts</a> (using the <code>+ssl</code> option), or:</p>
 
-<div class="terminal">
-    wget http://www.erlang.org/download/otp_src_R13B04.tar.gz<br />
-    tar xzf otp_src_R13B04.tar.gz<br />
-    cd otp_src_R13B04<br />
-    ./configure<br />
-    make<br />
-    sudo make install<br />
-</div>
+<pre>
+wget http://www.erlang.org/download/otp_src_R15B.tar.gz
+tar xzf otp_src_R15B.tar.gz
+cd otp_src_R15B
+./configure
+make
+sudo make install
+</pre>
 
 <p><em>Windows:</em></p>
 
-<p>Chicago Boss hasn't actually been tested on Windows, but you can be the first! You can install Erlang by downloading a binary from <a href="http://www.erlang.org/download.html">the Erlang download page</a>. </p>
+<p>Chicago Boss works on Windows when you follow <a href="https://github.com/evanmiller/ChicagoBoss/wiki/Windows-instructions">Windows instructions</a>. </p>
 
 <h3>II.3. Database options</h3>
 
-<p>For this tutorial, we'll use an in-memory database, so there's nothing to install. When you want to get serious, check out <a href="#meet-tyrant">Appendix A: Meet The Tyrant</a>.</h3>
+<p>For this tutorial, we'll use an in-memory database, so there's nothing to install. When you want to get serious, check out <a href="#meet-tyrant">Appendix A: Meet The Tyrant</a>. For a list of all available databases, visit GitHub repository of <a href="https://github.com/evanmiller/boss_db/tree/master/src/db_adapters">Boss DB adapters</a>.</p>
 
 <a name="my-first-boss"></a>
 <h3>II.4. My First Boss</h3>
 
-<p>We're finally ready to have some fun. First, download Chicago Boss, unpack, and cd:</p>
+<p>We're finally ready to have some fun. First, download Chicago Boss, untar, and cd:</p>
 
-<div class="terminal">
-    wget http://www.chicagoboss.org/attachments/download/7/ChicagoBoss-0.4.5.tar.gz<br />
-    tar xzf ChicagoBoss-0.4.5.tar.gz<br />
-    cd ChicagoBoss-0.4.5
-</div>
+<pre>
+wget https://github.com/downloads/evanmiller/ChicagoBoss/ChicagoBoss-0.7.2.tar.gz
+tar xzf ChicagoBoss-0.7.2.tar.gz
+cd ChicagoBoss-0.7.2
+</pre>
 
-<p>The way things are currently set up, there's actually nothing to install. You'll do all your work right in the source directory. To upgrade Boss you'll just copy over a few files, and to start a new project, you'll just download a fresh copy of Boss.</p>
+<p>The way things are in Chicago Boss 0.7.2 is that you need to build Chicago Boss first and then create a new project that will host your code.</p>
 
-<p>Boss ships with a little "Hello, world!" app. Let's see if it works:</p>
+<p>To build Chicago Boss and create a new project:</p>
 
-<div class="terminal">
-    make<br />
-./START-DEV.SH
-</div>
+<pre>
+make
+make app PROJECT=evening
+</pre>
 
-<p>There will be a lot of PROGRESS REPORTs flying by on your terminal but hopefully everything is OK. Now point your web browser to:</p>
-
-<code>http://localhost:8001/</code>
+<p>Now change directory into the new projects and start it (there will be a lot of PROGRESS REPORTS flying by on your terminal but hopefully there is no big scary error messages):</p>
+<pre>
+cd ../evening
+./init-dev.sh
+</pre>
+<p>Open http://localhost:8001/ in your browser and you should see a message: No routes matched the requested URL...</p>
 
 <p>(Obviously, if you're running Boss on another machine, change <span class="code">localhost</span> to the name of that machine.)</p>
 
-<p>You should get a friendly little greeting from the Boss, complete with Gothic finger tattoos.</p>
-
 <p>The terminal with the PROGRESS REPORTs is actually a shell that has direct access to the server. In this shell, you can type in any Erlang command, interact with the database, and use the full Boss API. It's pretty convenient, and it's a good place to learn a few commands.</p>
 
-<p>Let's try a few. The greeting you see in the web browser actually comes from the database. Let's find it. That's right, we're about to type in the shell with all the PROGRESS REPORTs. Just trust me.</p>
+<p>Let's create a hello world message which we later will update to show a different greeting from a database. Put this into src/controller/evening_greeting_controller.erl</p>
 
-<div class="terminal">
-&gt; Greetings = boss_db:find(greeting, []).
-</div>
+<pre>
+-module(evening_greeting_controller, [Req]).
+-compile(export_all).
+
+index('GET', []) ->
+    {output, "<strong>Hello World!</strong>"}.
+</p>
+
+<p>After you save the controller, run ./rebar compile and open http://localhost:8001/greeting/index</p>
+
+<p>Create model for greetings in src/model/greeting.erl</p>
+
+<pre>
+-module(greeting, [Id, GreetingText]).
+-compile(export_all).
+</pre>
+<p>Open http://localhost:8001/doc/greeting to see list of functions that the framework provides for all your models of the box.</p>
+
+<p>Right now, you do not have greetings created and if you type in the shell with all the PROGRESS REPORTs a command to fetch all greetings and assign them to a variable, your result will be an empty Erlang list.</p>
+
+<pre>
+1> InitialGreetings = boss_db:find(greeting, []).
+</pre>
 
 <p>That command searches the database for greetings that match the search criteria. In the second argument we've specified an empty list of search criteria, so it should search for all greetings. The command should return something like this:</p>
 
-<div class="terminal">
-[{greeting, "greeting-1", "Boss says Hello!"}]
-</div>
+<pre>
+[]
+</pre>
 
-<p>What you see there is a list with a single BossRecord. A BossRecord looks like an ordinary tuple, but it has special powers. First let's get the BossRecord out of the list:</p>
+because there are no greetings in the database. Let's create one greeting and save it to the database.
 
-<div class="terminal">
-    &gt; Greeting = hd(Greetings). % Pop the only BossRecord off the list<br />
+<pre>
+2> FirstGreeting = greeting:new(id, "Boss says Hello!").
+{greeting,id,"Boss says Hello!"}
+3> FirstGreeting:save().
+{ok, {greeting, "greeting-1", "Boss says Hello!"}}
+</pre>
+
+<p>What you see there is a list with a single BossRecord. A BossRecord looks like an ordinary tuple, but it has special powers. First let's get the BossRecord out of the list of our saved greetings:</p>
+
+<pre>
+4> Saved = boss_db:find(greeting, []).
+[{greeting,"greeting-1","Hello"}].
+5> Greeting = hd(Saved). % Pop the only BossRecord off the list
 {greeting,"greeting-1","Boss says Hello!"}
-</div>
+</pre>
 
 <p>Now let's invoke some powers:</p>
 
-<div class="terminal">
-    &gt; Greeting:attribute_names().<br />
+<pre>
+6> Greeting:attribute_names().
 [id, greeting_text]
-</div>
+</pre>
 
 <p>The function <span class="code">attribute_names</span> returns a list of the BossRecord's attributes. These attributes are an essential aspect of programming with Chicago Boss; think of them as database columns or text fields. We will define a list of attributes for every data model in our project. Here we see that the greeting model only has two attributes (<span class="code">id</span> and <span class="code">greeting_text</span>), and we can access them with individual function calls like this:</p>
 
-<div class="terminal">
-    &gt; Greeting:greeting_text().<br />
-    "Boss says Hello!"<br />
-    &gt; Greeting:id().<br />
-    "greeting-1"<br />
-</div>
+<pre>
+7> Greeting:greeting_text().
+"Boss says Hello!"
+8> Greeting:id().
+"greeting-1"
+</pre>
 
 <p>The <span class="code">id</span> attribute is special. It belongs to all BossRecords and its values are unique. We'll see that IDs are automatically generated and are always prefixed with the object type (e.g. "greeting-"). It's not that important, but the ID <em>number</em> is also unique, so that if there's a greeting-1, there will not be a user-1, and if there's a user-42, there will not be a greeting-42.</p>
 
 <p>Anyway, BossRecords also come with setter functions. Recall that Erlang is a single-assignment language, so if we change the BossRecord, we need to assign it to a new variable. Let's try changing the message:</p>
 
-<div class="terminal">
-&gt; NewGreeting = Greeting:greeting_text("Do I look like Santa Claus?").<br />
-{greeting,"greeting-1",<br />
-&nbsp;&nbsp;&nbsp;&nbsp;"Do I look like Santa Claus?"}<br />
-</div>
+<pre>
+9> NewGreeting = Greeting:set(greeting_text, "Do I look like Santa Claus?").
+{greeting,"greeting-1","Do I look like Santa Claus?"}
+</pre>
 
-<p>Now go back to your web browser and refresh. Do you see the new message?</p>
+<p>Now let's update the controller to show the greeting that we just saved using the same commands that we typed in the console.</p>
 
-<p>You shouldn't. We still need to save the changes we've made to the database. Saving can be accomplished with the <span class="code">save()</span> function:</p>
+<pre>
+-module(evening_greeting_controller, [Req]).
+-compile(export_all).
 
-<div class="terminal">
-    &gt; NewGreeting:save().<br />
-    {ok, {greeting,"greeting-2",
-    &nbsp;&nbsp;&nbsp;&nbsp;"Do I look like Santa Claus?"}}
-</div>
+index('GET', []) ->
+    SavedGreetings = boss_db:find(greeting, []),
+    FirstGreeting = hd(SavedGreetings),
+    {output, FirstGreeting:greeting_text()}.
+</pre>
+
+<p>Now go back to your web browser and open URL to execute the controller. Do you see the new message "Do I look like Santa Clause?" message?</p>
+
+<p>You shouldn't. We still need to save the changes we've made to the database. Saving can be accomplished with the <b>save()</b> function:</p>
+
+<pre>
+10> NewGreeting:save().
+{ok, {greeting,"greeting-2", "Do I look like Santa Claus?"}}
+</pre>
 
 <p>Now go back to your web browser and refresh. Tada!</p>
 
-<p>Next, let's add another greeting to the database. We use the <span class="code">greeting:new/2</span> function to create a greeting:</p>
+<p>Next, let's add another greeting to the database. We use the <b>greeting:new/2</b> function to create a greeting:</p>
 
-<div class="terminal">
-    &gt; MyGreeting = greeting:new(id, "Where's mine?").<br />
+<pre>
+11> MyGreeting = greeting:new(id, "Where's mine?").
 {greeting, id, "Where's mine?"}
-</div>
+</pre>
 
-<p>Recall that the greeting model has two attributes: <span class="code">id</span> and <span class="code">greeting_text</span>. The <span class="code">new</span> function is always invoked with a value for each attribute: no more, no less. <em>The attribute order is important!</em> It's defined in the model file, which we'll get to in a few minutes. For now, let's make sure we got the order right. Check the <span class="code">id</span>:</p>
+<p>Recall that the greeting model has two attributes: <b>id</b> and <b>greeting_text</b>. The <b>new</b> function is always invoked with a value for each attribute: no more, no less. <em>The attribute order is important!</em> It's defined in the model file, which we'll get to in a few minutes. For now, let's make sure we got the order right. Check the <b>id</b>:</p>
 
-<div class="terminal">
-    &gt; MyGreeting:id().<br />
+<pre>
+12> MyGreeting:id().
 id
-</div>
+</pre>
 
-<p>And the <span class="code">greeting_text</span>:</p>
+<p>And the <b>greeting_text</b>:</p>
 
-<div class="terminal">
-    &gt; MyGreeting:greeting_text().<br />
+<pre>
+13> MyGreeting:greeting_text().
 "Where's mine?"
-</div>
+</pre>
 
-<p>Looks OK. Notice that we passed in the atom <span class="code">id</span> instead of an ID string. That tells Boss that we want the ID to be generated for us. The ID will be generated as soon as we save the BossRecord:</p>
+<p>Looks OK. Notice that we passed in the atom <b>id</b> instead of an ID string. That tells Boss that we want the ID to be generated for us. The ID will be generated as soon as we save the BossRecord:</p>
 
-<div class="terminal">
-    &gt; {ok, SavedGreeting} = MyGreeting:save().<br />
-    {ok, {greeting, "greeting-2", "Where's mine?"}}
-</div>
+<pre>
+14> {ok, SavedGreeting} = MyGreeting:save().
+{ok, {greeting, "greeting-2", "Where's mine?"}}
+</pre>
 
 <p>The ID is always in the second position, but we can access it with the getter function too:</p>
 
-<div class="terminal">
-    &gt; SavedGreeting:id().<br />
+<pre>
+15> SavedGreeting:id().
 "greeting-2"
-</div>
+</pre>
 
 <p>Since the new greeting has an ID, we know for sure it's in the database. Let's prove it:</p>
 
-<div class="terminal">
-    &gt; boss_db:find(greeting, []).<br />
-    [{greeting, "greeting-1", "Do I look like Santa Claus?"},<br />
-&nbsp;{greeting, "greeting-2", "Where's mine?"}]
- </div>
+<pre>
+16> boss_db:find(greeting, []).
+[{greeting,"greeting-1","Do I look like Santa Claus?"},
+ {greeting,"greeting-2","Boss says Hello!"},
+ {greeting,"greeting-3","Where's mine?"}]
 
- <p>Now we're rolling! If you go back to your web browser and refresh a few times, you should see both messages appear (the page just picks one at random each page load).</p>
+</pre>
+
 
  <p>So far we've been pulling things out of the database by executing searches. But if we know the ID, we can just pull that one record. Let's try it, just for kicks:</p>
 
-<div class="terminal">
-    &gt; boss_db:find("greeting-1").<br />
+<pre>
+17> boss_db:find("greeting-1").
 {greeting, "greeting-1", "Do I look like Santa Claus?"}
-</div>
+</pre>
 
-<p>That function (<span class="code">boss_db:find/1</span>) is probably the function you'll use more than any other in Chicago Boss programming, so get to know it well. Fortunately it's pretty easy: just pass in the ID as a string. If you want to make sure the ID corresponds to the model you think it does, just use the <span class="code">boss_db:type/1</span> function:</p>
+<p>That function (<b>boss_db:find/1</b>) is probably the function you'll use more than any other in Chicago Boss programming, so get to know it well. Fortunately it's pretty easy: just pass in the ID as a string. If you want to make sure the ID corresponds to the model you think it does, just use the <b>boss_db:type/1</b> function:</p>
 
-<div class="terminal">
-    &gt; boss_db:type("greeting-1").<br />
+<pre>
+18> boss_db:type("greeting-1").
 greeting
-</div>
+</pre>
 
-<p>That comes in handy for defensive programming. (The <span class="code">type</span> function isn't completely trivial, it returns <span class="code">undefined</span> if there's no record with that ID in the database.)</p>
+<p>That comes in handy for defensive programming. (The <span class="code">type</span> function isn't completely trivial, it returns <b>undefined</b> if there's no record with that ID in the database.)</p>
 
-<p>Hey, did you realize that we've already covered the <span class="code">C</span> as in Create, the <span class="code">R</span> as in Read, and the <span class="code">U</span> as in Update of <span class="code">CRUD</span>? All that's left is <span class="code">D</span> as in Delete! Let's kill that greeting that Boss shipped with:</p>
+<p>Hey, did you realize that we've already covered the <b>C</b> as in Create, the <b>R</b> as in Read, and the <b>U</b> as in Update of <b>CRUD</b>? All that's left is <b>D</b> as in Delete! Let's kill the first greeting that we created:</p>
 
-<div class="terminal">
-    &gt; boss_db:delete("greeting-1").<br />
+<pre>
+19> boss_db:delete("greeting-1").
 ok
-</div>
+</pre>
 
 <p>And to prove it's not in the database any longer:</p>
 
-<div class="terminal">
-    &gt; boss_db:find(greeting, []).<br />
-[{greeting, "greeting-2", "Where's mine?"}]
-</div>
+<pre>
+20> boss_db:find(greeting, []).
+[{greeting,"greeting-2","Boss says Hello!"},
+ {greeting,"greeting-3","Where's mine?"}]
+
+</pre>
 
 <p>A shorter way to check how many items are in the database is the <span class="code">boss_db:count/1</span> function. It takes the model type as the only argument:</p>
 
-<div class="terminal">
-    &gt; boss_db:count(greeting).<br />
+<pre>
+21> boss_db:count(greeting).
 1
-</div>
+</pre>
 
 <p>There's another version, <span class="code">boss_db:count/2</span>, which takes a list of search criteria as the second argument. <span class="code">count</span> performs fewer database queries than <span class="code">find</span>, but with Chicago Boss, this difference isn't a big deal.</p>
 
@@ -267,11 +312,54 @@ ok
 
 <p>Before we start writing a program, I'm going to let you in on a couple of tricks that will help you along the way.</p>
 
-<p>The first is the <span class="code">/admin</span> interface. <span class="code">/admin</span> lets you do the same things we were doing in the shell, but through a web interface. Point your browser to</p>
+<p>The first is the <span class="code">/admin</span> interface. <span class="code">/admin</span> lets you do the same things we were doing in the shell, but through a web interface. It used to be included by default with every ChicagoBoss installation and now it comes as a separate application that can be installed along side ChicagoBoss.</p>
 
-<code>http://localhost:8001/admin</code>
+<p>Download ChicagoBoss Administration application from GitHub https://github.com/evanmiller/cb_admin to reside in the same parent directory that ChicagoBoss and "evening" source code is:</p>
 
-<p>Click on "greeting" to check it out. With <span class="code">/admin</span> you can</p>
+<p>
+|-ChicagoBoss<br/>
+|-evening<br/>
+|-cb_admin<br/>
+</p>
+
+<pre>
+git clone git://github.com/evanmiller/cb_admin.git
+cd cb_admin
+./rebar compile
+</pre>
+
+<p>Update evening/boss.config for the "evening" application to let ChicagoBoss framework know that when you start the "evening" application, cb_admin application also needs to be started.</p>
+
+<pre>
+[{boss, [
+    {path, "../ChicagoBoss"},
+    {vm_cookie, "abc123"},
+    {applications, [evening]},
+    {db_host, "localhost"},
+    {db_port, 1978},
+    {db_adapter, mock},
+    {log_dir, "log"},
+    {server, mochiweb},
+    {port, 8001},
+    {session_adapter, mock},
+    {session_key, "_boss_session"},
+    {session_exp_time, 525600}
+]},
+{ evening, [
+    {path, "../evening"},
+    {base_url, "/"}
+]},
+{cb_admin, [
+    {path, "../cb_admin"},
+    {allow_ip_blocks, ["127.0.0.1"]},
+    {base_url, "/admin"}
+]}
+].
+</pre>
+
+<p>If the evening application is running in an Erlang console, shut it down with Ctrl+D and start it back up using ./start-dev and it will use the information about cb_admin from the updated boss.config. Once the "evening" application starts, point your browser to <a href="http://localhost:8001/admin">http://localhost:8001/admin</a></p>
+
+<p>Click on Models tab and then "greeting" to check it out. With <span class="code">/admin</span> you can</p>
 
 <ul>
     <li>See a list of records in the database</li>
@@ -291,7 +379,7 @@ ok
 
 <p>To see all of the generated functions that your model has (plus any functions you wrote), just point your browser to</p>
 
-<code>http://localhost:8001/doc/MODELNAME</code>
+<code>http://localhost:8001/doc/modelname</code>
 
 <p>(e.g., <span class="code">/doc/greeting</span>)</p>
 
@@ -348,11 +436,11 @@ ok
 <p>This file will be a template written in the <a href="http://www.djangoproject.com/documentation/0.96/templates/">Django Template Language</a>. Let's put a dumb little list into our template:</p>
 
 <pre>
-&lt;ol&gt;
+<ol>
 {% for voter in voters %}
-&lt;li&gt;{{ voter.first_name }} {{ voter.last_name }} - {{ voter.address }}&lt;/li&gt;
+<li>{{ voter.first_name }} {{ voter.last_name }} - {{ voter.address }}</li>
 {% endfor %}
-&lt;/ol&gt;
+</ol>
 </pre>
 
 <p>We're not winning any design awards, but hey. Note that variables in the template have complete access to BossRecord attributes with the simple dot notation. Under the hood it's calling the getter functions, so we need to use the underscore form rather than the CamelCase names. Anyhow, save and close.</p>
@@ -366,7 +454,7 @@ ok
 -module(voter_controller, [Req]).
 -compile(export_all).
 
-list('GET', []) -&gt;
+list('GET', []) ->
     Voters = boss_db:find(voter, []),
     {ok, [{voters, Voters}]}.
 </pre>
@@ -386,7 +474,7 @@ list('GET', []) -&gt;
 <p>(So Chicago Boss can actually access our controller functions.)</p>
 
 <pre>
-list('GET', []) -&gt;
+list('GET', []) ->
 </pre>
 
 <p>Each action is associated with a function of the same name. The function takes two arguments (or three, if you choose to implement log-ins, <a href="#logins">see below</a>). The first argument is the HTTP request method, passed as an atom. As we'll see later on, this is especially powerful in conjunction with Erlang's pattern-matching. The second argument is a list of tokens in the URL beyond the controller name and action name; this is how we get "pretty" URLs without needing a separate URL routing file. This token list is also powerful in conjunction with Erlang's pattern-matching, but for now, the token list is empty.</p>
@@ -408,7 +496,7 @@ Voters = boss_db:find(voter, []),
 
 <p>And... that's it! Point your browser to see your very first app in action:</p>
 
-<code>http://localhost:8001/voter/list</code>
+<pre>http://localhost:8001/voter/list</pre>
 
 <p>You should see your list of voters and their addresses. Cool, huh?</p>
 
@@ -423,20 +511,20 @@ Voters = boss_db:find(voter, []),
 <p>Now let's have a little more fun. Let's make a page for viewing our Notes on each voter. Start by modifying the list template, <span class="code">view/voter/list.html</span>. Change Line 3 to have a link, like this:</p>
 
 <pre>
-&lt;li&gt;&lt;a href="/voter/view/{{ voter.id }}"&gt;{{ voter.first_name }} {{ voter.last_name }}&lt;/a&gt;
+<li><a href="/voter/view/{{ voter.id }}">{{ voter.first_name }} {{ voter.last_name }}</a>
 </pre>
 
 Now open a new file called <span class="code">view/voter/view.html</span>, and put this into it:
 
 <pre>
-&lt;h1&gt;{{ voter.first_name }} {{ voter.last_name }}&lt;/h1&gt;
-&lt;b&gt;Address&lt;/b&gt;&lt;br /&gt;
-{{ voter.address|linebreaksbr }}&lt;br /&gt;
+<h1>{{ voter.first_name }} {{ voter.last_name }}</h1>
+<b>Address</b><br />
+{{ voter.address|linebreaksbr }}<br />
 
-&lt;b&gt;Notes&lt;/b&gt;&lt;br /&gt;
-{{ voter.notes|linebreaksbr }}&lt;br /&gt;
+<b>Notes</b><br />
+{{ voter.notes|linebreaksbr }}<br />
 
-&lt;a href="/voter/list"&gt;Back to the voter list&lt;/a&gt;
+<a href="/voter/list">Back to the voter list</a>
 </pre>
 
 <p>Here we're applying Django's <span class="code">linebreaksbr</span> filter to the Notes and Address, which just adds HTML breaks in the appropriate places.</p>
@@ -444,7 +532,7 @@ Now open a new file called <span class="code">view/voter/view.html</span>, and p
 <p>All that's left is the controller glue. Add this function to the end of <span class="code">voter_controller.erl</span>:</p>
 
 <pre>
-view('GET', [VoterId]) -&gt;
+view('GET', [VoterId]) ->
     Voter = boss_db:find(VoterId),
     {ok, [{voter, Voter}]}.
 </pre>
@@ -466,14 +554,14 @@ view('GET', [VoterId]) -&gt;
 
     <p>For our application, we're going to make voters belong to Ward Bosses. Open up <span class="code">model/voter.erl</span> and add an attribute called <span class="code">WardBossId</span> which will tell us which Ward Boss a voter belongs to. The file should end up looking like this:</p>
 
-    <pre>
+<pre>
 -module(Id, FirstName, LastName, Address, Notes, WardBossId]).
 -compile(export_all).
 </pre>
 
 <p>Save but don't close. Just for kicks, go open the voter <span class="code">/doc</span> page,</p>
 
-<code>http://localhost:8001/doc/voter</code>
+<pre>http://localhost:8001/doc/voter</pre>
 
 <p>It should look the same as before, but now there's an <span class="code">WardBossId</span> attribute as well as <span class="code">ward_boss_id</span> getter and setter functions.</p>
 
@@ -485,7 +573,7 @@ view('GET', [VoterId]) -&gt;
 
 <p>Save and close, then refresh the <span class="code">/doc</span> page. Notice something new?</p>
 
-<code>ward_boss() -&gt; WardBoss</code>
+<code>ward_boss() -> WardBoss</code>
 
 <p>"Retrieves the ward_boss with Id equal to the WardBossId of this voter"</p>
 
@@ -529,14 +617,14 @@ view('GET', [VoterId]) -&gt;
 <pre>
 -define(SECRET_STRING, "Not telling secrets!").
 
-session_identifier() -&gt;
+session_identifier() ->
     mochihex:to_hex(erlang:md5(?SECRET_STRING ++ Id)).
 
-check_password(Password) -&gt;
+check_password(Password) ->
     Salt = mochihex:to_hex(erlang:md5(Name)),
     user_lib:hash_password(Password, Salt) =:= PasswordHash.
 
-login_cookies() -&gt;
+login_cookies() ->
     [ mochiweb_cookies:cookie("user_id", Id, [{path, "/"}]),
         mochiweb_cookies:cookie("session_id", session_identifier(), [{path, "/"}]) ].
 </pre>
@@ -549,18 +637,18 @@ login_cookies() -&gt;
 
 <pre>
 {% if error %}
-&lt;font color="red"&gt;{{ error }}&lt;/font&gt;
+<font color="red">{{ error }}</font>
 {% endif %}
-&lt;form method="post"&gt;
-Name:&lt;br /&gt;
-&lt;input name="name" /&gt;&lt;br /&gt;&lt;br /&gt;
+<form method="post">
+Name:<br />
+<input name="name" /><br /><br />
 
-Password:&lt;br /&gt;
-&lt;input name="password" type="password" /&gt;&lt;br /&gt;&lt;br /&gt;
+Password:<br />
+<input name="password" type="password" /><br /><br />
 
-&lt;input type="submit" value="Log in" /&gt;
-&lt;input type="hidden" name="redirect" value="{{ redirect|default_if_none:"/voter/list" }}" /&gt;
-&lt;/form&gt;
+<input type="submit" value="Log in" />
+<input type="hidden" name="redirect" value="{{ redirect|default_if_none:"/voter/list" }}" />
+</form>
 </pre>
 
 <p>(If you have a flair for design, I'm sure you can do better.) Note that we have a hidden field here for redirecting the user; this is useful in cases where we want to redirect the user depending on how they arrived at the log-in page. Save and close.</p>
@@ -575,7 +663,7 @@ Password:&lt;br /&gt;
 (Nothing different from what we saw in <span class="code">voter_controller.erl</span>.) Now add the following to <span class="code">controller/user_controller.erl</span>:
 
 <pre>
-login('GET', []) -&gt;
+login('GET', []) ->
     {ok, [{redirect, Req:header(referer)}]};
 </pre>
 
@@ -584,18 +672,18 @@ login('GET', []) -&gt;
     <p>Now for the "hard" part, processing login credentials. If the password checks out, we'll set the login cookies and redirect the user; otherwise, we'll return some kind of error. Add this:</p>
 
     <pre>
-login('POST', []) -&gt;
+login('POST', []) ->
     Name = Req:post_param("name"),
     case boss_db:find(ward_boss, [{name, Name}], 1) of
-        [WardBoss] -&gt;
+        [WardBoss] ->
             case WardBoss:check_password(Req:post_param("password")) of
-                true -&gt;
+                true ->
                     {redirect, proplists:get_value("redirect",
                         Req:post_params(), "/"), WardBoss:login_cookies()};
-                false -&gt;
+                false ->
                     {ok, [{error, "Bad name/password combination"}]}
             end;
-        [] -&gt;
+        [] ->
             {ok, [{error, "No Ward Boss named " ++ Name}]}
     end.
 </pre>
@@ -606,10 +694,10 @@ login('POST', []) -&gt;
 -module(user_lib).
 -compile(export_all).
 
-hash_password(Password, Salt) -&gt;
+hash_password(Password, Salt) ->
     mochihex:to_hex(erlang:md5(Salt ++ Password)).
 
-hash_for(Name, Password) -&gt;
+hash_for(Name, Password) ->
     Salt = mochihex:to_hex(erlang:md5(Name)),
     hash_password(Password, Salt).
 </pre>
@@ -617,7 +705,7 @@ hash_for(Name, Password) -&gt;
     <p>Save and close. We are almost ready to start logging in users. Let's go back to our voter list page and add a log-in link. Add this line to the top of <span class="code">view/voter/list.html</span>:</p>
 
 <pre>
-&lt;p&gt;&lt;a href="/user/login"&gt;Log in&lt;/a&gt;&lt;/p&gt;
+<p><a href="/user/login">Log in</a></p>
 </pre>
 
     <p>Save and close. Now we just need a user! Let's cheat and add it through the <span class="code">/admin</span> interface. Navigate to:</p>
@@ -628,15 +716,15 @@ hash_for(Name, Password) -&gt;
 
     <p>Not to worry&mdash;go back to the Chicago Boss shell, the one with all the PROGRESS REPORTs that we did all the work in before. Type:</p>
 
-    <div class="terminal">
+<pre>
 user_lib:hash_for("Bathhouse John", "password").
-</div>
+</pre>
 
 <p>That command will give you a password hash for the name "Bathhouse John" and the password "password". Paste that hash (without the quotes, dummy) into the <span class="code">/admin</span> form along with the name "Bathhouse John", and then click "Create ward_boss"</p>
 
 <P>Now we should have a user we can log in with. Let's test it out. Go back to the voter list page:</p>
 
-<code>http://localhost:8001/voter/list</code>
+<pre>http://localhost:8001/voter/list</pre>
 
 <p>Click the "Log in" link we created just a minute ago. Now attempt to log in as Bathhouse John. If all is well, you should be redirected to the voter list page; otherwise, you should get an error in red at the top.</p>
 
@@ -648,20 +736,20 @@ user_lib:hash_for("Bathhouse John", "password").
 <p>First things first: protect the voter list! Open up <span class="code">controller/voter_controller.erl</span> and add this as the first function:</p>
 
 <pre>
-before_(_) -&gt;
+before_(_) ->
     user_lib:require_login(Req).
 </pre>
 
 <P>Before executing an action, Chicago Boss checks to see if the controller has an <span class="code">before_</span> function. If so, it passes the action name to the <span class="code">before_</span> function and checks the return value. If Boss gets a return value of <span class="code">{ok, Credentials}</span>, it proceeds to execute the action, <em>and it passes <span class="code">Credentials</span> as the third argument to the action</em>. If Boss instead gets <span class="code">{redirect, Location}</span>, it redirects the user without executing the action at all. Note that if an action only takes two arguments, the <span class="code">before_</span> step is skipped altogether.</p>
 
 <p>So to ensure <span class="code">before_</span> is invoked, we need to modify the actions to take a third argument. Modify the controller's function definitions like so:</span>
-
+<p>From:</p>
 <pre>
-list('GET', [], WardBoss) -&gt;
+list('GET', [], WardBoss) ->
 </pre>
-
+<p>To:</p>
 <pre>
-view('GET', [VoterId], WardBoss) -&gt;
+view('GET', [VoterId], WardBoss) ->
 </pre>
 
 <p>When we're finished, these functions will have access to the BossRecord of the currently logged-in user (<span class="code">WardBoss</span>). But for now, just save and close, because we need to define the <span class="code">require_login/1</span> logic.</p>
@@ -669,16 +757,16 @@ view('GET', [VoterId], WardBoss) -&gt;
 <p>Open up <span class="code">lib/user_lib.erl</span> and add the following:</p>
 
 <pre>
-require_login(Req) -&gt;
+require_login(Req) ->
     case Req:cookie("user_id") of
-        undefined -&gt; {redirect, "/user/login"};
-        Id -&gt;
+        undefined -> {redirect, "/user/login"};
+        Id ->
             case boss_db:find(Id) of
-                undefined -&gt; {redirect, "/user/login"};
-                WardBoss -&gt;
+                undefined -> {redirect, "/user/login"};
+                WardBoss ->
                     case WardBoss:session_identifier() =:= Req:cookie("session_id") of
-                        false -&gt; {redirect, "/user/login"};
-                        true -&gt; {ok, WardBoss}
+                        false -> {redirect, "/user/login"};
+                        true -> {ok, WardBoss}
                     end
             end
      end.
@@ -687,13 +775,13 @@ require_login(Req) -&gt;
 <p>That's all there is to it. Save and close. Not only is the voter list now password-protected, but we can replace the log-in link with a welcome message. Open up <span class="code">view/voter/list.html</span> and change the first line to:</p>
 
 <pre>
-&lt;p&gt;How The Kids, {{ ward_boss.name }}?&lt;/p&gt;
+<p>How The Kids, {{ ward_boss.name }}?</p>
 </pre>
 
 <p>All that's left is the glue code. Open up <span class="code">controller/voter_controller.erl</span> and change the list function to:</p>
 
 <pre>
-list('GET', [], WardBoss) -&gt;
+list('GET', [], WardBoss) ->
     Voters = boss_db:find(voter, []),
     {ok, [{voters, Voters}, {ward_boss, WardBoss}]}.
 </pre>
@@ -713,37 +801,37 @@ list('GET', [], WardBoss) -&gt;
 
 <pre>
 {% if errors %}
-&lt;ol&gt;
+<ol>
 {% for error in errors %}
-&lt;li&gt;&lt;font color=red&gt;{{ error }}&lt;/font&gt;
+<li><font color=red>{{ error }}</font>
 {% endfor %}
-&lt;/ol&gt;
+</ol>
 {% endif %}
 
-&lt;form method="post"&gt;
-First and last name:&lt;br /&gt;
-&lt;input name="first_name" value="{{ voter.first_name|default_if_none:"" }}" /&gt;
-&lt;input name="last_name" value="{{ voter.last_name|default_if_none:"" }}" /&gt;&lt;br /&gt;&lt;br /&gt;
+<form method="post">
+First and last name:<br />
+<input name="first_name" value="{{ voter.first_name|default_if_none:"" }}" />
+<input name="last_name" value="{{ voter.last_name|default_if_none:"" }}" /><br /><br />
 
-Address&lt;br /&gt;
-&lt;textarea name="address"&gt;{{ voter.address|default_if_none:"" }}&lt;/textarea&gt;&lt;br /&gt;&lt;br /&gt;
+Address<br />
+<textarea name="address">{{ voter.address|default_if_none:"" }}</textarea><br /><br />
 
-Notes&lt;br /&gt;
-&lt;textarea name="notes"&gt;{{ voter.notes|default_if_none:"" }}&lt;/textarea&gt;&lt;br /&gt;&lt;br /&gt;
+Notes<br />
+<textarea name="notes">{{ voter.notes|default_if_none:"" }}</textarea><br /><br />
 
-&lt;input type="submit" value="Submit form" /&gt;
-&lt;/form&gt;
+<input type="submit" value="Submit form" />
+</form>
 </pre>
 
 <p>Next let's add some validation code to the model. As of v0.3.3, Chicago Boss has some built-in validation machinery. To add tests, we need to add a function called <span class="code">voter:validation_tests/0</span> which returns a list of <span class="code">{TestMessage, TestFunction}</span> tuples. The <span class="code">TestFunction</span> will be a fun of arity 0. You'll see in a second. Open up <span class="code">model/voter.erl</span> and add the following:</p>
 
 <pre>
-validation_tests() -&gt;
-    [{fun() -&gt; length(FirstName) &gt; 0 end,
+validation_tests() ->
+    [{fun() -> length(FirstName) > 0 end,
             "Please enter a first name"},
-        {fun() -&gt; length(LastName) &gt; 0 end,
+        {fun() -> length(LastName) > 0 end,
             "Please enter a last name"},
-        {fun() -&gt; string:str(Address, "Chicago") &gt; 0 end,
+        {fun() -> string:str(Address, "Chicago") > 0 end,
             "Address is not in Chicago! What good is that??"}].
 </pre>
 
@@ -752,15 +840,15 @@ validation_tests() -&gt;
 <p>Finally, we modify the controller code, <span class="code">controller/voter_controller.erl</span>. Add this:</p>
 
 <pre>
-register('GET', [], WardBoss) -&gt;
+register('GET', [], WardBoss) ->
     {ok, []};
-register('POST', [], WardBoss) -&gt;
+register('POST', [], WardBoss) ->
     Voter = voter:new(id, Req:post_param("first_name"), Req:post_param("last_name"),
         Req:post_param("address"), Req:post_param("notes"), WardBoss:id()),
     case Voter:save() of
-        {ok, SavedVoter} -&gt; 
+        {ok, SavedVoter} -> 
             {redirect, "/voter/view/"++SavedVoter:id()};
-        {error, Errors} -&gt;
+        {error, Errors} ->
            {ok, [{errors, Errors}, {voter, Voter}]}
     end.
 </pre>
@@ -769,7 +857,7 @@ register('POST', [], WardBoss) -&gt;
 
 <p>Try out the new feature by pointing your browser to:</p>
 
-<code>http://localhost:8001/voter/register</code>
+<pre>http://localhost:8001/voter/register</pre>
 
 <p>For kicks, type in a voter who's not in Chicago and see what happens. Then try one with an address in Chicago. If everything works, it should take you to our beautiful voter information page. If so, congratulations! You are now processing and validating user input!</p>
 
@@ -790,19 +878,19 @@ register('POST', [], WardBoss) -&gt;
 <p>Also, while we're there, add a link to the voter registration page to the bottom:</p>
 
 <pre>
-&lt;p&gt;&lt;a href="/voter/register"&gt;Register a new voter&lt;/a&gt;&lt;/p&gt;
+<p><a href="/voter/register">Register a new voter</a></p>
 </pre>
 
 <p>Save and close. Next open up <span class="code">controller/voter_controller.erl</span>. Rip out the current implementation of <span class="code">list</span> and replace it with:</p>
 
 <pre>
-list('GET', [], WardBoss) -&gt;
+list('GET', [], WardBoss) ->
     {ok, [{ward_boss, WardBoss}]}.
 </pre>
 
 <p>Rather than search the database ourselves, we take advantage of the <span class="code">has</span> association and do all the querying that way. Point your browser back to:</p>
 
-<code>http://localhost:8001/voter/list</code>
+<pre>http://localhost:8001/voter/list</pre>
 
 <p>You should just see the voters that you created through your form, and none of the voters we made with the <span class="code">/admin</span> interface. Go ahead and create a couple more voters using your applicatin. You made it, now play with it!</p>
 
@@ -814,13 +902,13 @@ list('GET', [], WardBoss) -&gt;
 <p>First let's provide a log-out link next to our welcome message. Change the first line of <span class="code">view/voter/list.html</span> to this:</p>
 
 <pre>
-&lt;p&gt;How The Kids, {{ ward_boss.name }}? (&lt;a href="/user/logout"&gt;Quick, Log Me Out!&lt;/a&gt;)&lt;/p&gt;
+<p>How The Kids, {{ ward_boss.name }}? (<a href="/user/logout">Quick, Log Me Out!</a>)</p>
 </pre>
 
 <p>The log-out link will just reset the user's cookies and redirect somewhere, so we don't need a new template file for it. Let's pop open <span class="code">controller/user_controller.erl</span> and add a new function:</p>
 
 <pre>
-logout('GET', []) -&gt;
+logout('GET', []) ->
     {redirect, "/",
         [ mochiweb_cookies:cookie("user_id", "", [{path, "/"}]),
             mochiweb_cookies:cookie("session_id", "", [{path, "/"}]) ]}.
@@ -860,32 +948,32 @@ logout('GET', []) -&gt;
 <p>Now we can get busy with the RSS feed. Open up a new template called <span class="code">view/voter/rss.html</span> (don't worry about the .html extension, we'll get the MIME type right in a minute). You might be accustomed to fancy RSS generation tools, but forget it, it's easy enough to get things done the old-fashioned way so here we go. Just paste this in:</p>
 
 <pre>
-{% autoescape on %}&lt;?xml version="1.0" encoding="utf-8"?&gt;
-&lt;rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" 
-        xmlns:dc="http://purl.org/dc/elements/1.1/"&gt;
-   &lt;channel&gt;
-   &lt;title&gt;Chicago Votes&lt;/title&gt;
-   &lt;atom:link href="http://localhost:8001/voter/rss" rel="self" type="application/rss+xml" /&gt;
-   &lt;link&gt;http://localhost:8001/voter/list&lt;/link&gt;
-   &lt;description&gt;All the folks that's fit to vote!&lt;/description&gt;
-   &lt;language&gt;en-us&lt;/language&gt;
+{% autoescape on %}<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
+   <channel>
+   <title>Chicago Votes</title>
+   <atom:link href="http://localhost:8001/voter/rss" rel="self" type="application/rss+xml" />
+   <link>http://localhost:8001/voter/list</link>
+   <description>All the folks that's fit to vote!</description>
+   <language>en-us</language>
    {% for voter in voters %}
    {% if forloop.first %}
-   &lt;lastBuildDate&gt;{{ voter.creation_time|date:"r" }}&lt;/lastBuildDate&gt;
+   <lastBuildDate>{{ voter.creation_time|date:"r" }}</lastBuildDate>
    {% endif %}
-       &lt;item&gt;
+       <item>
            {% if voter.ward_boss %}
-           &lt;dc:creator&gt;{{ voter.ward_boss.name }}&lt;/dc:creator&gt;
+           <dc:creator>{{ voter.ward_boss.name }}</dc:creator>
            {% endif %}
-           &lt;guid isPermaLink="true"&gt;http://localhost:8001/voter/view/{{ voter.id }}&lt;/guid&gt;
-           &lt;link&gt;http://localhost:8001/voter/view/{{ voter.id }}&lt;/link&gt;
-           &lt;title&gt;{{ voter.first_name }} {{ voter.last_name }}&lt;/title&gt;
-           &lt;description&gt;{{ voter.notes }}&lt;/description&gt;
-           &lt;pubDate&gt;{{ voter.creation_time|date:"r" }}&lt;/pubDate&gt;
-       &lt;/item&gt;
+           <guid isPermaLink="true">http://localhost:8001/voter/view/{{ voter.id }}</guid>
+           <link>http://localhost:8001/voter/view/{{ voter.id }}</link>
+           <title>{{ voter.first_name }} {{ voter.last_name }}</title>
+           <description>{{ voter.notes }}</description>
+           <pubDate>{{ voter.creation_time|date:"r" }}</pubDate>
+       </item>
    {% endfor %}
-   &lt;/channel&gt;
-&lt;/rss&gt;{% endautoescape %}
+   </channel>
+</rss>{% endautoescape %}
 </pre>
 
 <p>Notice the <span class="code">date</span> filter applied to <span class="code">voter.creation_time</span>. This filter makes our lives a hundred times easier in terms of generating an RFC-822 timestamp, so I kind of lied when I said we didn't have fancy RSS generation tools.</p>
@@ -893,7 +981,7 @@ logout('GET', []) -&gt;
 <p>Now we just need to get it glued up. Open up <span class="code">controller/voter_controller.erl</span> and add an action. For now we won't worry about authentication since most RSS feeds are pretty much a secret anyhow.</p>
 
 <pre>
-rss('GET', []) -&gt;
+rss('GET', []) ->
     Voters = boss_db:find(voter, [], 20, 0, creation_time, num_descending),
     {ok, [{voters, Voters}]}.
 </pre>
@@ -944,18 +1032,18 @@ rss('GET', []) -&gt;
 <a name="download-cabinet"></a>
 <h4>A.1. Download and Install Tokyo Cabinet</h4>
 
-<p>Tokyo Tyrant requires a software library called <a href="http://1978th.net/tokyocabinet/">Tokyo Cabinet</a>.</p>
+<p>Tokyo Tyrant requires a software library called <a href="http://fallabs.com/tokyocabinet/">Tokyo Cabinet</a>.</p>
 
 <p><em>Mac/Linux:</em></p>
 
-<div class="terminal">
-    wget http://1978th.net/tokyocabinet/tokyocabinet-1.4.44.tar.gz</br />
-    tar xzf tokyocabinet-1.4.44.tar.gz</br />
-    cd tokyocabinet-1.4.44</br />
+<pre>
+    wget http://fallabs.com/tokyocabinet/tokyocabinet-1.4.47.tar.gz</br />
+    tar xzf tokyocabinet-1.4.47.tar.gz</br />
+    cd tokyocabinet-1.4.47</br />
     ./configure</br />
     make</br />
     sudo make install</br />
-</div>
+</pre>
 
 <a name="download-tyrant"></a>
 <h4>A.2. Download and Install Tokyo Tyrant</h4>
@@ -964,21 +1052,21 @@ rss('GET', []) -&gt;
 
 <p><em>Mac and Linux:</em></p>
 
-<div class="terminal">
-    wget http://1978th.net/tokyotyrant/tokyotyrant-1.1.40.tar.gz<br />
-    tar xzf tokyotyrant-1.1.40.tar.gz<br />
-    cd tokyotyrant-1.1.40<br />
+<pre>
+    wget http://fallabs.com/tokyotyrant/tokyotyrant-1.1.41.tar.gz<br />
+    tar xzf tokyotyrant-1.1.41.tar.gz<br />
+    cd tokyotyrant-1.1.41<br />
     ./configure<br />
     make<br />
     sudo make install<br />
-</div>
+</pre>
 
 <p>If everything went smoothly, Tokyo Tyrant is now installed on your system. To get it up and running in your home directory, just do</p>
 
-<div class="terminal">
-    cd ~<br />
-ttserver -log ttserver.log boss-test.tct
-</div>
+<pre>
+   cd ~<br />
+    ttserver -log ttserver.log boss-test.tct
+</pre>
 
 <p>That will create a table database called <span class="code">boss-test.tct</span> right in your home directory, along with a log file called <span class="code">ttserver.log</span>. You can stop the database at any time with Control-C. This setup will work fine for now, but if you're planning to do serious development, you will want Tokyo Tyrant running as a daemon under its own username with files in its own directory. The following section will explain how to do that.</p>
 
@@ -986,9 +1074,9 @@ ttserver -log ttserver.log boss-test.tct
 
 <p>Open up <span class="code">boss.config</span> and change this line:</p>
 
-<div class="terminal">
+<pre>
     {db_driver, boss_db_driver_mock},
-</div>
+</pre>
 
 <p>To this:</p>
 
@@ -1003,18 +1091,18 @@ ttserver -log ttserver.log boss-test.tct
 
 <p>First, create a user for Tokyo Tyrant:</p>
 
-<div class="terminal">
+<pre>
 sudo adduser --system --no-create-home --group ttserver
-</div>
+</pre>
 
 <p>Next create the three directories that Tyrant will write files in:</p>
 
-<div class="terminal">
+<pre>
     sudo mkdir /var/run/ttserver<br />
     sudo mkdir /var/lib/ttserver<br />
     sudo mkdir /var/log/ttserver<br />
     sudo chown ttserver:ttserver /var/*/ttserver<br />
-</div>
+</pre>
 
 <p>Finally, Tyrant will need its own init.d script so that it automatically starts up when the computer boots. Here's the script I use, just save it to <span class="code">/etc/init.d/ttserver</span>:</p>
 
@@ -1022,21 +1110,22 @@ sudo adduser --system --no-create-home --group ttserver
 
 <p>Try out the script by starting up Tyrant:</p>
 
-<div class="terminal">
+<pre>
 sudo /etc/init.d/ttserver start
-</div>
+</pre>
 
 <p>If everything seemed to work, we need to tell the system that we want this script to be run at startup and shutdown. Do it with:</p>
 
-<div class="terminal">
+<pre>
 sudo update-rc.d ttserver defaults
-</div>
+</pre>
 
 <p>Congratulations. You now own your very own Tyrant.</p>
 
 <a name="changes"></a>
 <h2>Appendix B: Changelog</h2>
 <ul>
+    <li>March 8, 2012: Update to Chicago Boss 0.7.2</li>
     <li>February 28, 2011: Update to Chicago Boss 0.4.5; fix bug in SavedGreeting command; add note about enabling SSL via MacPorts</li>
     <li>September 7, 2010: Update to Chicago Boss 0.4.0 (Tyrant is optional; Web/ is abolished)</li>
     <li>June 21, 2010: Bugfix: "has_many" is supposed to be "has"</li>
@@ -1047,7 +1136,6 @@ sudo update-rc.d ttserver defaults
     <li>April 30, 2010: Install Tokyo Cabinet from sources on Linux (<span class="code">apt-get</span> provides wrong version); update <span class="code">wget</span> command to ChicagoBoss-0.3.1 to prevent problems issuing DB commands before loading the "Hello, World!" page</li>
     <li>April 29, 2010: Initial draft</li>
 </ul>
-<p><em><a href="/">Back to Evan Miller's home page</a></em></p>
 
             </div>
         </div>
