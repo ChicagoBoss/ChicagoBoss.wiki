@@ -670,8 +670,7 @@ login('GET', []) ->
     <p>Here we're supplying the form with the URL of the page that the user came from, which is stored in the "Referer" HTTP header. We get access to the headers through <span class="code">Req</span>, which as mentioned is a SimpleBridge request object with all sorts of goodies. In just a second we'll use it to access POST parameters.</p>
 
     <p>Now for the "hard" part, processing login credentials. If the password checks out, we'll set the login cookies and redirect the user; otherwise, we'll return some kind of error. Add this:</p>
-
-    <pre>
+<pre>
 login('POST', []) ->
     Name = Req:post_param("name"),
     case boss_db:find(ward_boss, [{name, Name}], 1) of
@@ -687,10 +686,9 @@ login('POST', []) ->
             {ok, [{error, "No Ward Boss named " ++ Name}]}
     end.
 </pre>
-
     <p>Save and close. We're not <em>quite</em> done here. Back in our model file we referred to a function called <span class="code">user_lib:hash_password/1</span>, which we haven't actually written yet. Create a file called <span class="code">lib/user_lib.erl</span> and put this into it:</p>
 
-    <pre>
+<pre>
 -module(user_lib).
 -compile(export_all).
 
