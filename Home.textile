@@ -28,3 +28,4 @@ h3. Deploy
 h3. Community
 * "Mailing List":http://groups.google.com/group/chicagoboss
 * [[Tips and Tricks]]
+* [[Functional Tests As A Tree Of Continuations]]
