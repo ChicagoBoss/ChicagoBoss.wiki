@@ -561,7 +561,7 @@ view('GET', [VoterId]) ->
     <p>For our application, we're going to make voters belong to Ward Bosses. Open up <span class="code">model/voter.erl</span> and add an attribute called <span class="code">WardBossId</span> which will tell us which Ward Boss a voter belongs to. The file should end up looking like this:</p>
 
 <pre>
--module(Id, FirstName, LastName, Address, Notes, WardBossId]).
+-module(voter, [Id, FirstName, LastName, Address, Notes, WardBossId]).
 -compile(export_all).
 </pre>
 
