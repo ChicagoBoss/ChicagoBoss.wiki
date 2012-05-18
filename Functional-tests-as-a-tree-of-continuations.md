@@ -51,6 +51,8 @@ and here is what it produces:
     sys 	0m0.290s
 
 ### The example listed above will NOT work on your system.  I extended the test framework with tests for "tag_of_type" as a learning exercise. My code is not nice and will not be published. :)
+If you want to use the code example as shown above, remove the lines that start with "boss_assert:tag_of_type"
+and it might work on your provided login form.
 
 Anyhow, the framework is nice and fast and it would be cool to have more boss_asserts for more UI elements.
 I envision tests for content of text field, class names, type of input fields and the like.
