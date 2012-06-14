@@ -13,12 +13,14 @@ h3. Develop
 * [[Quickstart]]
 * [[Installation]]
 * [[Configuration]]
-* [[Admin Interface]]
 * [[Useful Erlang Libraries]]
 * [[Upgrades]]
 * [[Windows instructions]]
 * "API":http://chicagoboss.org/api.html
 
+h3. Apps
+* *[[Admin Interface]]*
+* "Colosimo":https://github.com/imperialwicket/colosimo (example app with user registration)
 
 h3. Deploy
 * [[Deploy]]
