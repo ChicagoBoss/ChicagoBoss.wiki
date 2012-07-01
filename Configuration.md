@@ -91,6 +91,7 @@ The rest of the configuration options go in the <code>boss</code> config stanza.
 * **session_key**: Cookie key for sessions. Defaults to "_boss_session"
 * **session_exp_time**: Expiration time for the session cookie. Defaults to 525600 
 * **session_mnesia_nodes**: (optional, Mnesia sessions only) - List of Mnesia nodes, defaults to node()
+* **session_domain**: (optional, sets the Domain=x cookie option), this can be used by ex: to enable subdomain apps (*.domain.com) with the param ".domain.com" => {session_domain, ".domain.com"}
 
 ## Templates
 
