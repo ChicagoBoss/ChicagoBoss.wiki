@@ -79,7 +79,8 @@ The rest of the configuration options go in the <code>boss</code> config stanza.
 * **port** - The port to run the server on. Defaults to 8001.
 * **server** - The HTTP server to use. Valid values are:
   * **mochiweb** - The [Mochiweb](http://code.google.com/p/mochiweb/) Web Server
-  * **misultin** - The [Misultin](https://github.com/ostinelli/misultin) Web Server
+  * **misultin** - The [Misultin](https://github.com/ostinelli/misultin) Web Server (deprecated)
+  * **cowboy** - The [Cowboy](https://github.com/extend/cowboy) Web Server (COMET, WebSockets (soon), highly scalable, ...)
 
 ## Sessions
 
