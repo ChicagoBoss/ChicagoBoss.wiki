@@ -30,10 +30,10 @@ The rest of the configuration options go in the <code>boss</code> config stanza.
 * **db_adapter** - The database adapter to use. Valid values are:
   * **mock** - In-memory (non-persistent) database, useful for testing
   * **mnesia** - Mnesia
-  * **mongodb**- MongoDB
-  * **mysql** - MySQL
-  * **pgsql** - PostgreSQL
-  * **riak** - Riak
+  * **mongodb**- [MongoDB](https://github.com/mongodb/mongodb-erlang)
+  * **mysql** - [MySQL](https://github.com/dizzyd/erlang-mysql-driver)
+  * **pgsql** - [PostgreSQL](https://github.com/wg/epgsql)
+  * **riak** - [Riak](https://github.com/basho/riak-erlang-client)
   * **tyrant** - Tokyo Tyrant
 * **db_write_mode** and **db_read_mode** - Options specific to the [[MongoDB Adapter]]
 * **db_shards** - A list of proplists with per-shard database configuration. The proplists override the above options, and should contain two additional options:
