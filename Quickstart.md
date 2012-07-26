@@ -56,3 +56,9 @@ And if you need to stop it:
 Now ask all your friends to visit your web page and try to get Rahm to stop saying hello.
 
 It simply can't be done!
+
+Furthermore, you can hot code reload by performing two and a half simple extra steps:
+
+    0.5) Upload new the code
+    1) ./rebar compile
+    2) ./init.sh reload
