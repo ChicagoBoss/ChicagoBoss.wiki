@@ -21,6 +21,7 @@ h3. Develop
 h3. Apps
 * *[[Admin Interface]]*
 * "Colosimo":https://github.com/imperialwicket/colosimo (example app with user registration)
+* "draw":https://github.com/mihawk/draw (example app with WebSockets)
 
 h3. Deploy
 * [[Deploy]]
