@@ -2,27 +2,24 @@ Here's the code necessary to write a very simple CB app. Let's suppose we have a
 
 First, we create a new Chicago Boss project. Under the Chicago Boss directory:
 
-<pre><code class="sh">
-$ make app PROJECT=simple
+<pre><code class="sh">$ make app PROJECT=simple
 </code></pre>
 
 This creates the directory <code>simple</code> on the same level as the Chicago Boss installation.
 
 Next we define a <code>library_book</code> model. Under the <code>simple</code> directory:
 
-model/library_book.erl:
+<code>/simple/src/model/library_book.erl</code>:
 
-<pre><code class="erlang">
--module(library_book, [Id, Title, AuthorName]).
+<pre><code class="erlang">-module(library_book, [Id, Title, AuthorName]).
 -compile(export_all).
 </code></pre>
 
 Next we define a controller for pulling records from the database. We prefix the filename of our controller with the name of our project.
 
-controller/simple_library_book_controller.erl:
+<code>/simple/src/controller/simple_library_book_controller.erl</code>:
 
-<pre><code class="erlang">
--module(simple_library_book_controller, [Req]).
+<pre><code class="erlang">-module(simple_library_book_controller, [Req]).
 -compile(export_all).
 
 list('GET', []) ->
@@ -32,10 +29,9 @@ list('GET', []) ->
 
 Finally we make a template file that puts all of the data into a pretty table.
 
-view/library_book/list.html:
+<code>/simple/src/view/library_book/list.html</code>:
 
-<pre><code class="html_django">
-<table>
+<pre><code class="html_django"><table>
 <tr><td>Title</td><td>Author</td></tr>
 {% for book in books %}
 <tr><td>{{ book.title }}</td>
@@ -46,3 +42,9 @@ view/library_book/list.html:
 </code></pre>
 
 And that's it! Visiting http://localhost:8001/library_book/list will show us all the library books in the database.
+
+h2. Further Tutorials
+
+This is the most basic of introductions for ChicagoBoss, which doesn't explain many of the unique features that make it such a great way to build web applications. The community has been developing
+
+* "An Evening with ChicagoBoss":http://chicagoboss.org/tutorial.pdf, which explains the fundamentals of ChicagoBoss and details how to use features such as writing advanced database queries, sending and receiving email, pushing data to multiple clients in real-time with COMET and more. 
