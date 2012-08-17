@@ -1,6 +1,7 @@
 All configuration takes place in <code>boss.config</code> in your project directory. The following options go in your application's config stanza:
 
-* **path** - Path to your application directory (root, not ebin)
+* **path** - Path to your application directory (root, not ebin.) relative to where you run rebar and the init scripts from.
+  * Should include your app directory name. "." or "./" is not sufficient. Use "../app_directory" or the absolute path if you compile and start from the app directory.
 * **base_url** - The base URL of the application. Defaults to "/".
 * **domains** - A list of domains that this application will serve. Defaults to <code>all</code> [[Example|domains_example]]
 
