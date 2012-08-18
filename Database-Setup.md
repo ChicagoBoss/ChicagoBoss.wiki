@@ -4,11 +4,11 @@ Once you move a system from the `mock` database adapter, you will need to create
 
 ## Mnesia
 
-Here is a script that will inspect your models and build tables for you. It lives in `/priv/init/`, but requires that you change the `-module()` declaration and the `APPNAME` definition to meet your application's name.
+Here is a script that will inspect your models and build tables for you. It lives in `/priv/init/`, but requires that you change the `-module()` declaration and the `APPNAME` definition to meet your application's name. Note that `migrate/0`, `rebuild/0` and `recreate_table/1` are helper commands that may be useful during development.
 
 ```erlang
 -module(greetings_02_db).
--export([init/0, reset/0, recreate_table/1]).
+-export([init/0, migrate/0, rebuild/0, recreate_table/1]).
 
 -define(APPNAME, greetings).
 -define(MODELS, [list_to_atom(M) || M <- boss_files:model_list(?APPNAME)]).
@@ -36,7 +36,11 @@ create_table(Nodes, Table, Attributes) ->
     mnesia:create_table(Table, [{attributes, Attributes},
                                {disc_copies, Nodes}]).
 
-reset() ->
+migrate() ->
+    mnesia:stop(),
+    init().
+
+rebuild() ->
     mnesia:stop(),
     mnesia:delete_schema(?NODES),
     init().
