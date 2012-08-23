@@ -1,42 +1,46 @@
 _Step 1._ Install Erlang.
 
-_Step 2._ Download Chicago Boss and extract.
+_Step 2._ Download Chicago Boss and extract the archive.
 
 _Step 3._ Get thee to a terminal
 
-    cd ChicagoBoss-0.6.3
+    cd ChicagoBoss
     make
     make app PROJECT=rahm
     cd ../rahm
 
-_Step 4._ Write an application. Put this into src/controller/rahm_greeting_controller.erl:
+_Step 4._ Write an application. Put this into `src/controller/rahm_greeting_controller.erl`:
 
-    -module(rahm_greeting_controller, [Req]).
-    -compile(export_all).
+```erlang
+-module(rahm_greeting_controller, [Req]).
+-compile(export_all).
  
-    hello('GET', []) ->
-        {output, "<strong>Rahm says hello!</strong>"}.
+hello('GET', []) ->
+    {output, "<strong>Rahm says hello!</strong>"}.
+```
 
 _Step 5._ Start the development server
 
     ./init-dev.sh
 
-_Step 6._ Try it out in a web browser: http://localhost:8001/greeting/hello
+_Step 6._ Try it out in a web browser: `http://localhost:8001/greeting/hello`
 
 _Step 7._ Stop the development server
 
     q().
 
-_Step 8._ Write a conformance test. Put this into src/test/functional/rahm_test.erl: 
+_Step 8._ Write a conformance test. Put this into `src/test/functional/rahm_test.erl`: 
 
-    -module(rahm_test).
-    -compile(export_all).
+```erlang
+-module(rahm_test).
+-compile(export_all).
  
-    start() ->
-        boss_web_test:get_request("/greeting/hello", [],
-            [ fun boss_assert:http_ok/1,
-                fun(Res) -> boss_assert:tag_with_text("strong", 
-                    "Rahm says hello!", Res) end ], []).
+start() ->
+    boss_web_test:get_request("/greeting/hello", [],
+        [ fun boss_assert:http_ok/1,
+            fun(Res) -> boss_assert:tag_with_text("strong", 
+                "Rahm says hello!", Res) end ], []).
+```
 
 _Step 9._ Build for production and run the conformance test
 
