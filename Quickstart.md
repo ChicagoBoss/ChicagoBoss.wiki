@@ -29,7 +29,8 @@ _Step 7._ Stop the development server
 
     q().
 
-_Step 8._ Write a conformance test. Put this into `src/test/functional/rahm_test.erl`: 
+_Step 8._ Write a conformance test. Put this into `src/test/functional/rahm_test.erl`:
+(you will need a copy of boss.config named boss._test_.config and reference a database for testing in this config file if you like)
 
 ```erlang
 -module(rahm_test).
