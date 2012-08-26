@@ -36,3 +36,5 @@ Raspberry Pi:
 * USB Keyboard and USB Mouse
 
 That's it for now.  Ask the [Google Groups](http://groups.google.com/group/chicagoboss) list if you have any questions.
+
+![Raspberry Pi running ChicagoBoss](https://lh5.googleusercontent.com/-5x6Ph3wDpbs/UDbIPGyi2BI/AAAAAAAAADc/DxF64xH9euw/s1600/photo.JPG)
