@@ -27,6 +27,7 @@ h3. Deploy
 * [[Deploy]]
 * [[Boss on ARM]]
 * "Boss on Heroku":https://github.com/vorn/ChicagoBoss-on-Heroku
+* [[ChicagoBoss on Raspberry Pi]]
 
 h3. Community
 * "Mailing List":http://groups.google.com/group/chicagoboss ("Gmane":http://dir.gmane.org/gmane.comp.lang.erlang.chicagoboss *NEW*)
