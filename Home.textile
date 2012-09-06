@@ -25,6 +25,7 @@ h3. Apps
 
 h3. Deploy
 * [[Deploy]]
+* [[Boss on Amazon]]:http://imperialwicket.com/the-mob *NEW*
 * [[Boss on ARM]]
 * "Boss on Heroku":https://github.com/vorn/ChicagoBoss-on-Heroku
 * [[ChicagoBoss on Raspberry Pi]]
