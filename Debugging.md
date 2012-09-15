@@ -1,4 +1,4 @@
-# Debugging Requests
+## Requests
 
 A useful trick for understanding what the simple_bridge request looks like.
 
