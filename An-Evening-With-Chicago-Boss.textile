@@ -1027,7 +1027,7 @@ rss('GET', []) ->
 <a name="meet-tyrant"></a>
 <h2>Appendix A: Meet The Tyrant</h2>
 
-<p>Chicago Boss is compatible with one and only one database server: <a href="http://1978th.net/tokyotyrant/">Tokyo Tyrant</a>. Unfortunately, Tokyo Tyrant isn't yet available with a simple "apt-get," so this section will go through the details of setting up a Tyrant server on a Mac or Linux machine. It might be the hardest part of the whole guide.</p>
+<p>Chicago Boss is compatible with one and only one database server: <a href="http://fallabs.com/tokyotyrant/">Tokyo Tyrant</a>. Unfortunately, Tokyo Tyrant isn't yet available with a simple "apt-get," so this section will go through the details of setting up a Tyrant server on a Mac or Linux machine. It might be the hardest part of the whole guide.</p>
 
 <p>I am told that Mac users can install both Cabinet and Tyrant via <a href="http://www.macports.org/">MacPorts</a>.</p>
 
