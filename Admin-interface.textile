@@ -8,10 +8,10 @@ To install it please follow these steps:
 
 <pre>
 <code>$ cd cb_admin
-$ make
+$ rebar compile
 </code></pre> 
 
-Then add an entry for the cb_admin application in your project configuration file:
+If the `rebar compile` fails, check the path configuration to the `boss` application in `cb_admin/boss.config`. Then add an entry for the cb_admin application in your project configuration file:
 
 <pre><code>
     [{boss, [
