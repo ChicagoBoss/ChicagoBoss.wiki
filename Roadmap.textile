@@ -1,6 +1,6 @@
 h1. The Road to 1.0
 
-We hope the next major release of Chicago Boss will be 1.0, targeted for Autumn 2011. This page is an informal description of the 1.0 goals.
+We hope the next major release of Chicago Boss will be 1.0, targeted for -Autumn 2011- (*what is the new target date?*). This page is an informal description of the 1.0 goals.
 
 h2. Goal 1: Full OTP compliance
 
