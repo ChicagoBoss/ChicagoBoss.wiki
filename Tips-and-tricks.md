@@ -4,3 +4,4 @@
 * [[Automatic Schema Initialization for Mnesia]]
 * [[Internationalization]]
 * [[Debugging]]
+* [[Overwrite configuration with development configuration]]
