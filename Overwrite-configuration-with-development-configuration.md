@@ -1,10 +1,13 @@
-I want to overwrite some settings in boss.config with development settings. The code below can be used to have an additional 'boss_development.config' and 'boss_production.config' in which you can overwrite the basic settings from 'boss.config'.
+## Problem
+I want to overwrite some settings in boss.config with development settings. I'm used to at least environments a development and a production. But in addition an system integration and an acceptance environment are common in my environments as well.
 
-First it looks for boss_env in the operating system environment if not found it will fallback to the boss_env environment.
+## Solution
+First look for 'boss_env' in the operating system environment, if not found fallback to the boss_env environment. Use the result read 'boss_{environment}.config' and overwrite boss.config settings with the settings found in this file.
 
 Warning: I'm not sure which boss configuration environment parameters can be overwritten. I use it to overwrite my application specific environment parameters.
 
-`
+## Code
+```
 -module(app_00_config).
 -export([init/0]).
 -define(CONFIG_BASENAME, "boss").
@@ -32,4 +35,4 @@ app_config({App, Config}) ->
 app_config_set_env(App, Par, Val) ->
 	application:set_env(App, Par, Val),
 	true.
-`
+```
