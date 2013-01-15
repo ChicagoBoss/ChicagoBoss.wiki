@@ -2,5 +2,5 @@
 * "Miko Agenda":https://mikoagenda.com/
 * "Soapbox Poll":http://soapboxpoll.com/
 * "Tractis":https://www.tractis.com/
-* "IDEA Systems":https://www.idea.cz/
+* "IDEA Systems":http://www.idea.cz/
 * "Code Vault":http://cdv.lt/
