@@ -16,6 +16,7 @@ h3. Develop
 * [[Useful Erlang Libraries]]
 * [[Upgrades]]
 * [[Windows instructions]]
+* [[Req, friend and helper]]
 * "API":http://chicagoboss.org/api.html
 
 h3. Apps
