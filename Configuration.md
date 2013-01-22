@@ -72,7 +72,7 @@ The rest of the configuration options go in the <code>boss</code> config stanza.
 
 * **master_node** - For distributed configurations, the name of the master node.
  The master node runs global services (incoming mail, message queue, events, sessions).
- Should be an atom, e.g. **somenode@somehost**.
+ Can be an atom or string, e.g. **somenode@somehost** or "some node@somehost".
  The node name is specified in the **-sname** or **-name** argument in the startup script.
 * **mq_max_age** - Maximum age of messages in the [message queue], in seconds. Defaults to 60.
 
