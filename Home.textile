@@ -4,9 +4,10 @@ h2. Table of Contents
 
 h3. Tutorials
 * *"Chicago Boss: A Rough Introduction":http://evanmiller.org/chicago-boss-tutorial.pdf* (official tutorial)
-* *NEW* "ChicagoBoss example application":http://www.rambocoder.com/?p=17
-* *NEW* "Chicago Boss and Backbone.js":http://matthusby.posterous.com/94509638
-* *NEW* "Chicago Boss and Spine.js":http://sebastianhoitz.github.com/programming/2012/01/28/spinejs-and-chicago-boss/
+* "ChicagoBoss example application":http://www.rambocoder.com/?p=17
+* "Chicago Boss and Backbone.js":http://matthusby.posterous.com/94509638
+* "Chicago Boss and Spine.js":http://sebastianhoitz.github.com/programming/2012/01/28/spinejs-and-chicago-boss/
+* *NEW* "EUnit testing with Erlang and Chicago Boss":http://www.freemindsystems.com/blog/post/eunit-testing-with-erlang-and-chicago-boss
 * "ErlChat simple chat server":http://zianet.dk/blog/2011/12/13/erlchat-a-simple-chat-server-written-in-chicago-boss-a-web-framework-for-erlang/
 
 h3. Develop
