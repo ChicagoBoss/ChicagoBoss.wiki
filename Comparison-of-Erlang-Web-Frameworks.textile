@@ -66,8 +66,9 @@ h2. Maturity
 
 ||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
 |\7.PROJECT|
-|# Code commits|"~30":http://github.com/davebryson/beepbeep/commits/master|"~200":http://github.com/evanmiller/ChicagoBoss/commits/master|"~300":http://bitbucket.org/etc/erlang-web/|"~200":http://github.com/yariv/erlyweb/commits/master|"~400":http://github.com/rklophaus/nitrogen/commits/master|"~3500":https://github.com/zotonic/zotonic|
-|# List subscribers|?|"~80":http://groups.google.com/group/chicagoboss|?|"~350":http://groups.google.com/group/erlyweb|"~400":http://groups.google.com/group/nitrogenweb|"~275":http://groups.google.com/group/zotonic-users|
+|# Code commits|"~30":http://github.com/davebryson/beepbeep/commits/master|"~200":http://github.com/evanmiller/ChicagoBoss/commits/master|"~720":http://bitbucket.org/etc/erlang-web/|"~200":http://github.com/yariv/erlyweb/commits/master|"~400":https://github.com/nitrogen/nitrogen/commits/master|"~3500":https://github.com/zotonic/zotonic|
+|# Contributors|3|23|?|1|20|22|
+|# List subscribers|?|"~80":http://groups.google.com/group/chicagoboss|?|"~350":http://groups.google.com/group/erlyweb|"~640":http://groups.google.com/group/nitrogenweb|"~275":http://groups.google.com/group/zotonic-users|
 |Bug tracker?|no|"yes":/projects/chicagoboss/issues|"yes":http://sourceforge.net/tracker/?group_id=231549|"yes":http://code.google.com/p/erlyweb/issues/list|?|"yes":https://github.com/zotonic/zotonic/issues|
 |\7.HISTORY|
 |First release |2009|2010|2008|2006|2008|2009|
