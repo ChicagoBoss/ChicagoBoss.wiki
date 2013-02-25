@@ -69,7 +69,7 @@ h2. Maturity
 |# Code commits|"~30":http://github.com/davebryson/beepbeep/commits/master|"~200":http://github.com/evanmiller/ChicagoBoss/commits/master|"~720":http://bitbucket.org/etc/erlang-web/|"~200":http://github.com/yariv/erlyweb/commits/master|"~640":https://github.com/nitrogen/nitrogen/commits/master|"~3500":https://github.com/zotonic/zotonic|
 |# Contributors|3|23|?|1|20|22|
 |# List subscribers|?|"~80":http://groups.google.com/group/chicagoboss|?|"~350":http://groups.google.com/group/erlyweb|"~470":http://groups.google.com/group/nitrogenweb|"~275":http://groups.google.com/group/zotonic-users|
-|Bug tracker?|no|"yes":/projects/chicagoboss/issues|"yes":http://sourceforge.net/tracker/?group_id=231549|"yes":http://code.google.com/p/erlyweb/issues/list|?|"yes":https://github.com/zotonic/zotonic/issues|
+|Bug tracker?|no|"yes":/projects/chicagoboss/issues|"yes":http://sourceforge.net/tracker/?group_id=231549|"yes":http://code.google.com/p/erlyweb/issues/list|"yes":https://github.com/nitrogen/nitrogen/issues|"yes":https://github.com/zotonic/zotonic/issues|
 |\7.HISTORY|
 |First release |2009|2010|2008|2006|2008|2009|
 |Latest release|2009|2011|2009|2008|2010|2013|
