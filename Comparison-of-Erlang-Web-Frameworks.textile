@@ -44,6 +44,8 @@ h2. More Features
 |Module system|-|-|-|-|-|y|
 |Virtual Hosts|-|-|-|-|-|y|
 |Pluggable Access Control|-|?|-|-|-|y|
+|Automatic media resize|-|-|-|-|-|y|
+|PDF/EPS previews|-|-|-|-|-|y|
 
 h2. Technologies
 
