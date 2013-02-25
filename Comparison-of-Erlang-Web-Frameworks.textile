@@ -28,12 +28,19 @@ h2. More Features
 |Template localization|-|y|y|-|-|y|
 |UTF-8 in Erlang code |-|y|-|-|-|y|
 |Multilingual data|-|-|-|-|-|y|
+|Support for RTL languages|-|-|-|-|-|y|
+|Translations|en|en|en|en|en|de,es,et,fr,nl,pl,ru,tr,zh|
 |\7.JAVASCRIPT|
 |JSON generation      |-|y|-|-|y|y|
 |Built-in Comet       |-|y|-|-|y|y|
 |JS form validation   |-|-|-|-|y|y|
+|Server form validation|-|-|-|-|-|y|
 |\7.MOBILE|
-|Device specific templates|-|-|-|-|-|y|
+|User agent categorization|-|-|-|-|-|y|
+|User agent specific templates|-|-|-|-|-|y|
+|\7.OTHER|
+|Module system|-|-|-|-|-|y|
+|Virtual hosts|-|-|-|-|-|y|
 
 h2. Technologies
 
