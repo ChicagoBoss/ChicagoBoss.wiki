@@ -10,7 +10,7 @@ h2. Features
 |View/Controller (email)|-|y|-|-|-|y|
 |\7.DEVELOPMENT|
 |Admin interface        |-|y|-|-|-|y|
-|Automatic recompile    |-|y|-|y|-|-|
+|Automatic recompile    |-|y|-|y|-|y|
 |Framework for
 functional tests        |-|y|-|-|-|-|
 |\7.PRODUCTION|
