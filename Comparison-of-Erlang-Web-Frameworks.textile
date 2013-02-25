@@ -27,10 +27,13 @@ h2. More Features
 |\7.I18N/L10N|
 |Template localization|-|y|y|-|-|y|
 |UTF-8 in Erlang code |-|y|-|-|-|y|
+|Multilingual data|-|-|-|-|-|y|
 |\7.JAVASCRIPT|
 |JSON generation      |-|y|-|-|y|y|
 |Built-in Comet       |-|y|-|-|y|y|
 |JS form validation   |-|-|-|-|y|y|
+|\7.MOBILE|
+|Device specific templates|-|-|-|-|-|y|
 
 h2. Technologies
 
