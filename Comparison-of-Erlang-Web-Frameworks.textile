@@ -68,5 +68,5 @@ h2. Maturity
 |Bug tracker?|no|"yes":/projects/chicagoboss/issues|"yes":http://sourceforge.net/tracker/?group_id=231549|"yes":http://code.google.com/p/erlyweb/issues/list|?|"yes":https://github.com/zotonic/zotonic/issues|
 |\7.HISTORY|
 |First release |2009|2010|2008|2006|2008|2009|
-|Latest release|2009|2011|2009|2008|2010|2012|
+|Latest release|2009|2011|2009|2008|2010|2013|
 |Newest version|?   |[[Download|0.5.3]]|"1.4.1":http://www.erlang-web.org/download.html|"0.7.1":http://www.erlyweb.org/|"2.0.4":http://nitrogenproject.com/downloads|"0.9":http://zotonic.com/download|
