@@ -29,10 +29,12 @@ h2. More Features
 |UTF-8 in Erlang code |-|y|-|-|-|y|
 |Multilingual data|-|-|-|-|-|y|
 |Support for RTL languages|-|-|-|-|-|y|
-|Translations|en|en|en|en|en|de, es, et, fr, nl, pl, ru, tr, zh|
+|Translations|en|en|en|en|en|en, de, es, et, fr, nl, pl, ru, tr, zh|
+|Automatic language selection|-|y|-|-|-|y|
 |\7.JAVASCRIPT|
 |JSON generation      |-|y|-|-|y|y|
 |Built-in Comet       |-|y|-|-|y|y|
+|Built-in Websocket   |-|y|-|-|-|y|
 |JS form validation   |-|-|-|-|y|y|
 |Server form validation|-|-|-|-|-|y|
 |\7.MOBILE|
