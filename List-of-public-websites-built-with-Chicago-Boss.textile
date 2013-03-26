@@ -3,6 +3,7 @@
 * "Soapbox Poll":http://soapboxpoll.com/
 * "Tractis":https://www.tractis.com/
 * "IDEA Systems":http://www.idea.cz/
+* "KIWIS Web Intelligence":http://www.kiwis.cz/
 * "Code Vault":http://cdv.lt/
 * "NotNot":https://notnot.sejo-it.be/
 * "Concurix":http://www.concurix.com
