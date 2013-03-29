@@ -29,7 +29,7 @@ h3. Deploy
 * [[Deploy]]
 * "Boss on Amazon":http://imperialwicket.com/the-mob *NEW*
 * [[Boss on ARM]]
-* "Boss on Heroku":https://github.com/vorn/ChicagoBoss-on-Heroku
+* "Boss on Heroku":https://github.com/cstar/heroku-buildpack-chicagoboss *new buildpack*
 * [[ChicagoBoss on Raspberry Pi]]
 
 h3. Community
