@@ -55,6 +55,18 @@ The rest of the configuration options go in the <code>boss</code> config stanza.
             ] 
         ]}</pre></code>
 
+In case you're using a MongoDB replSet, you are in luck!  Boss_db can be configured to use a replSet like this
+<code><pre>
+    {db_adapter, mongodb},
+    {db_replication_set,  {<<"rs0">>, [{localhost, 27017}, {localhost, 27018}, {localhost, 27019}]}},
+    {db_read_mode, slave_ok},    
+</pre></ode>
+
+Replace "rs0" with the name of your replSet and exchange "localhost" for the server running your MongoDB replSet members.
+The option for db_read_mode allows for reading from the slaves vs. reading from the master.
+Keep in mind that depending on the location of the slaves it might be that you're getting old data.
+If you NEED 100% accurate data on read, use "master" instead of "slave_ok".
+
 ## Logging
 
 * **log_dir** - Directory in which to keep log files. Location is relative to the project directory. Defaults to "log".
