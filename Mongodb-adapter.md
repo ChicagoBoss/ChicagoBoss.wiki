@@ -1,4 +1,4 @@
-h1. MongoDB Adapter
+# MongoDB Adapter
 
 The MongoDB Adapter uses the [mongodb-erlang](https://github.com/TonyGen/mongodb-erlang) driver.
 
