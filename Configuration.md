@@ -62,7 +62,7 @@ In case you're using a MongoDB replSet, you are in luck!  Boss_db can be configu
     {db_read_mode, slave_ok},    
 </pre></ode>
 
-Replace "rs0" with the name of your replSet and exchange "localhost" for the server running your MongoDB replSet members.
+Replace "rs0" with the name of your [replSet](http://docs.mongodb.org/manual/replication/) and exchange "localhost" for the server running your MongoDB replSet members.
 The option for db_read_mode allows for reading from the slaves vs. reading from the master.
 Keep in mind that depending on the location of the slaves it might be that you're getting old data.
 If you NEED 100% accurate data on read, use "master" instead of "slave_ok".
