@@ -37,7 +37,7 @@ The rest of the configuration options go in the <code>boss</code> config stanza.
   * **pgsql** - [PostgreSQL](https://github.com/wg/epgsql)
   * **riak** - [Riak](https://github.com/basho/riak-erlang-client)
   * **tyrant** - Tokyo Tyrant
-* **db_write_mode** **db_read_mode**, and **db_replication_set** - Options specific to the [[MongoDB Adapter]]
+* **db_write_mode**, **db_read_mode**, and **db_replication_set** - Options specific to the [[MongoDB Adapter]]
 * **db_shards** - A list of proplists with per-shard database configuration. The proplists override the above options, and should contain two additional options:
   * **db_shard_models** - A list of models (atoms) which are stored on the shard.
   * **db_shard_id** - An atom used to identify the shard (required only for MySQL).
