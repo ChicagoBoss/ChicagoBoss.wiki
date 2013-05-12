@@ -40,7 +40,6 @@ h3. Community
 ** "GMANE":http://dir.gmane.org/gmane.comp.lang.erlang.chicagoboss
 * [[List of Public Websites Built With Chicago Boss]]
 * [[List of Companies Using Chicago Boss Internally]]
-* [[Functional Tests As A Tree Of Continuations]]
 
 h3. Benchmarks/Performance
 * "TechEmpower - Web Framework Benchmarks":http://www.techempower.com/benchmarks/
