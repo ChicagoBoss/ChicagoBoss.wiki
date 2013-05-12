@@ -9,16 +9,19 @@ h3. Tutorials
 * "EUnit testing with Chicago Boss":http://www.freemindsystems.com/blog/post/eunit-testing-with-erlang-and-chicago-boss
 * "ErlChat, a simple chat server":http://zianet.dk/blog/2011/12/13/erlchat-a-simple-chat-server-written-in-chicago-boss-a-web-framework-for-erlang/
 
-h3. Develop
-* [[Quickstart]]
+h3. Developing With ChicagoBoss
 * [[Installation]]
 * [[Configuration]]
-* [[Useful Erlang Libraries]]
+* [[Quickstart]]
+* "API":http://chicagoboss.org/api.html
 * [[Upgrades]]
 * [[Windows instructions]]
-* "API":http://chicagoboss.org/api.html
+** Erlang OTP
+*** [[Useful Erlang Libraries]]
+*** "Learn You Some Erlang":http://learnyousomeerlang.com/
+*** "Erlang OTP website":http://www.erlang.org/
 
-h3. Apps
+h3. Apps Built With ChicagoBoss
 * *[[Admin Interface]]*
 * "To-Do example using Backbone.js":https://bitbucket.org/atmb4u/todo_erlang
 * "Colosimo":https://github.com/imperialwicket/colosimo (An example app based on Postgresql, and has user registration.)
@@ -37,6 +40,8 @@ h3. Community
 * [[List of Public Websites Built With Chicago Boss]]
 * [[List of Companies Using Chicago Boss Internally]]
 * [[Functional Tests As A Tree Of Continuations]]
+
+
 
 h3. Benchmarks/Performance
 * "TechEmpower - Web Framework Benchmarks":http://www.techempower.com/benchmarks/
