@@ -16,6 +16,7 @@ h3. Developing With ChicagoBoss
 * "API":http://chicagoboss.org/api.html
 * [[Upgrades]]
 * [[Windows instructions]]
+* [[Tips and Tricks]]
 ** Erlang OTP
 *** [[Useful Erlang Libraries]]
 *** "Learn You Some Erlang":http://learnyousomeerlang.com/
@@ -27,21 +28,19 @@ h3. Apps Built With ChicagoBoss
 * "Colosimo":https://github.com/imperialwicket/colosimo (An example app based on Postgresql, and has user registration.)
 * "Draw":https://github.com/mihawk/draw (An example app with WebSockets.)
 
-h3. Deploy
-* [[Deploy]]
-* "Boss on Amazon":http://imperialwicket.com/the-mob *NEW*
+h3. Deploying
+* [[Deploy]] on stand alone servers.
+* "Boss on Amazon":http://imperialwicket.com/the-mob
+* "Boss on Heroku":https://github.com/cstar/heroku-buildpack-chicagoboss 
 * [[Boss on ARM]]
-* "Boss on Heroku":https://github.com/cstar/heroku-buildpack-chicagoboss *new buildpack*
-* [[ChicagoBoss on Raspberry Pi]]
+** [[ChicagoBoss on Raspberry Pi]]
 
 h3. Community
-* "Mailing List":http://groups.google.com/group/chicagoboss ("Gmane":http://dir.gmane.org/gmane.comp.lang.erlang.chicagoboss *NEW*)
-* [[Tips and Tricks]]
+* "Google Group":http://groups.google.com/group/chicagoboss 
+** "GMANE":http://dir.gmane.org/gmane.comp.lang.erlang.chicagoboss
 * [[List of Public Websites Built With Chicago Boss]]
 * [[List of Companies Using Chicago Boss Internally]]
 * [[Functional Tests As A Tree Of Continuations]]
-
-
 
 h3. Benchmarks/Performance
 * "TechEmpower - Web Framework Benchmarks":http://www.techempower.com/benchmarks/
