@@ -3,7 +3,7 @@ h2. Table of Contents
 * [[Roadmap]]
 
 h3. Tutorials
-* *"Chicago Boss: A Rough Introduction":http://evanmiller.org/chicago-boss-tutorial.pdf* (official tutorial)
+* *"Chicago Boss: A Rough Introduction":http://www.chicagoboss.org/tutorial.pdf* (The Official Tutorial - V. 0.7.0)
 * "ChicagoBoss example application":http://www.rambocoder.com/?p=17
 * "Chicago Boss and Backbone.js":http://matthusby.posterous.com/94509638
 * "Chicago Boss and Spine.js":http://sebastianhoitz.github.com/programming/2012/01/28/spinejs-and-chicago-boss/
