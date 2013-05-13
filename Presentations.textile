@@ -1,0 +1,7 @@
+h1. Chicago Boss Presentations:
+
+* Erlang Factory SF Bay 2013:
+** "A Web Framework built for comfort and speed - Evan Miller":http://www.youtube.com/watch?v=LGGo6bIuj8w
+*** Notes: This video presentation is a basic overview of the framework.
+** "All your cores are belong to us":http://www.youtube.com/watch?v=GyHXLIHtPDM
+*** Notes: This video presentation by "Concurix":http://concurix.com/ demonstrates how they used their tools to improve Erlang performance, and their use of Chicago Boss. 
