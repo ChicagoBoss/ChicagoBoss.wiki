@@ -5,3 +5,8 @@ h1. Chicago Boss Presentations:
 *** Notes: This video presentation is a basic overview of the framework.
 ** "All your cores are belong to us":http://www.youtube.com/watch?v=GyHXLIHtPDM
 *** Notes: This video presentation by "Concurix":http://concurix.com/ demonstrates how they used their tools to improve Erlang performance, and their use of Chicago Boss. 
+
+h1. Interviews
+
+** "An interview with Evan Miller about Chicago Boss":http://pdincau.wordpress.com/2013/02/11/an-interview-with-evan-miller-about-chicago-boss/
+*** Notes: Interview Date: 2/11/13, by Paolo D'Incau
