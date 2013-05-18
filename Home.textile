@@ -42,6 +42,7 @@ h3. Community
 * [[List of Public Websites Built With Chicago Boss]]
 * [[List of Companies Using Chicago Boss Internally]]
 * [[Presentations]]
+* #ChicagoBoss on Freenode IRC
 
 h3. Benchmarks/Performance
 * "TechEmpower - Web Framework Benchmarks":http://www.techempower.com/benchmarks/
