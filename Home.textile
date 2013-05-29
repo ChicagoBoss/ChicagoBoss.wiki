@@ -22,6 +22,7 @@ h3. Developing With ChicagoBoss
 *** "Learn You Some Erlang":http://learnyousomeerlang.com/
 *** "Erlang OTP website":http://www.erlang.org/
 ** "Elixir":http://elixir-lang.org/
+** "Boss form":https://github.com/ngaranko/boss_form
 
 h3. Apps Built With ChicagoBoss
 * *[[Admin Interface]]*
