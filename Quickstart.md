@@ -7,6 +7,7 @@ _Step 3._ Get thee to a terminal
     cd ChicagoBoss
     ./rebar get-deps # only needed if you downloaded from GitHub
     ./rebar compile
+    make
     make app PROJECT=rahm
     cd ../rahm
 
