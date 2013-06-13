@@ -2,7 +2,7 @@ This is a short guide to help current Ruby On Rails developers migrate to Chicag
 
 h3. Why Migrate to ChicagoBoss from Ruby On Rails "Rails"?
 
-In Short: "Performance, Scalability, & Robustness"
+  _In Short: "Performance, Scalability, & Robustness"_
 
 Ruby On Rails has been a very popular web development framework for years, and developers that use it benefit from allot of documentation, a huge number of libraries, and a strong community.  However, the main strength and weakness of "Rails" is that it's written it Ruby.  Ruby is a fun and productive programming language, but suffers from the lack of a scale-able concurrency model.  Ruby does offer a threading model to help provide some concurrency, but depending on the Ruby implementation you will have varying degrees of success.  Many developers and organizations opt to use the JRuby implementation because the Java run-time provides strong support for threading without a Global Interpreter Lock (GIL) like the native C based MRI implementation.  
 
