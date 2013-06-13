@@ -23,6 +23,9 @@ h3. Developing With ChicagoBoss
 *** "Erlang OTP website":http://www.erlang.org/
 ** "Elixir":http://elixir-lang.org/
 ** "Boss form":https://github.com/ngaranko/boss_form
+* Moving From Other Frameworks:
+** [[Ruby On Rails ]]
+
 
 h3. Apps Built With ChicagoBoss
 * *[[Admin Interface]]*
