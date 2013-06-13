@@ -17,7 +17,7 @@ ChicagoBoss was highly influenced by Ruby On Rails, and resembles it in many way
 A key difference that current Rails developers will notice between ChicagoBoss and Rails, is a major reduction in "Magic".  This can be good or bad depending on your perspective.  The fact that ChicagoBoss doesn't have generators for everything means that you will have to create the models, controllers, and views manually.  On the plus side, you are only creating what is necessary, and have a clear picture from the beginning of what going on in the application.
 
 h2. Conversions Between ChicagoBoss and Rails:
-    ......
+
 
 h3. Configuration
     ......
