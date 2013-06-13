@@ -2,7 +2,7 @@ This is a short guide to help current Ruby On Rails developers migrate to Chicag
 
 h3. Why Migrate to ChicagoBoss from Ruby On Rails "Rails"?
 
-  _In Short: "Performance, Scalability, & Robustness"_
+ * _In Short: "Performance, Scalability, & Robustness"_
 
 Ruby On Rails has been a very popular web development framework for years, and developers that use it benefit from allot of documentation, a huge number of libraries, and a strong community.  However, the main strength and weakness of "Rails" is that it's written it Ruby.  Ruby is a fun and productive programming language, but suffers from the lack of a scale-able concurrency model.  Ruby does offer a threading model to help provide some concurrency, but depending on the Ruby implementation you will have varying degrees of success.  Many developers and organizations opt to use the JRuby implementation because the Java run-time provides strong support for threading without a Global Interpreter Lock (GIL) like the native C based MRI implementation.  
 
@@ -16,8 +16,20 @@ ChicagoBoss was highly influenced by Ruby On Rails, and resembles it in many way
 
 A key difference that current Rails developers will notice between ChicagoBoss and Rails, is a major reduction in "Magic".  This can be good or bad depending on your perspective.  The fact that ChicagoBoss doesn't have generators for everything means that you will have to create the models, controllers, and views manually.  On the plus side, you are only creating what is necessary, and have a clear picture from the beginning of what going on in the application.
 
+h2. Conversions Between ChicagoBoss and Rails:
+    ......
 
-h3. BossDB and AcvitRecord
+h3. Configuration
+    ......
+
+h3. Models
+    ......
+
+h3. Controllers
+    ......
+
+h3. Views
+    ......
 
 More to come...
 
