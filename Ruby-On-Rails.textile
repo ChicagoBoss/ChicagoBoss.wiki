@@ -10,6 +10,8 @@ h3. ChicagoBoss & Rails
 
 ChicagoBoss was highly influenced by Ruby On Rails, and resembles it in many ways.  This makes the transition from Rails, easier because many concepts will move with you.  In practice it will feel allot like using Rails, which is a good thing!  Unfortunately, for current Ruby developers, Erlang and Ruby are very different.  This isn't to say that Erlang is hard to learn, it's just different, and will take some time to learn.  Additionally, the tools and libraries will generally have a different look and feel.  For this effort, you will be rewarded with a tool that will allow you to build highly scaleable and robust application that require fewer resources than a comparable Rails application would require.
 
-A key difference that current Rails developers will notice between ChicagoBoss and Rails, is a major reduction in "Magic".  
+A key difference that current Rails developers will notice between ChicagoBoss and Rails, is a major reduction in "Magic".  This can be good or bad depending on your perspective.  The fact that ChicagoBoss doesn't have generators for everything means that you will have to create the models, controllers, and views manually.  On the plus side, you are only creating what is necessary, and have a clear picture from the beginning of what going on in the application.
+
+More to come...
 
   
