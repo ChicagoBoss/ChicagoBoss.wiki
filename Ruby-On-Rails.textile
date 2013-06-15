@@ -26,6 +26,12 @@ h3. Models
     ......
 
 h3. Controllers
+
+*  Currently there is no notion of a central application controller. See:
+ "Rails Like Application Controller?":https://groups.google.com/forum/?fromgroups=#!searchin/chicagoboss/application$20controller/chicagoboss/XQFmwv8vCys/6oFfs443j5UJ
+ And
+ "Django Like Middleware?":https://groups.google.com/forum/?fromgroups=#!topic/chicagoboss/JyZDl3wNYcg
+
     ......
 
 h3. Views
