@@ -29,6 +29,7 @@ h3. Developing With ChicagoBoss
 
 h3. Apps Built With ChicagoBoss
 * *[[Admin Interface]]*
+* "Asset Pipeline":https://github.com/cstar/cb_asset_pipeline
 * "To-Do example using Backbone.js":https://bitbucket.org/atmb4u/todo_erlang
 * "Colosimo":https://github.com/imperialwicket/colosimo (An example app based on Postgresql, and has user registration.)
 * "Draw":https://github.com/mihawk/draw (An example app with WebSockets.)
