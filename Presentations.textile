@@ -4,7 +4,9 @@ h1. Chicago Boss Presentations:
 ** "A Web Framework built for comfort and speed - Evan Miller":http://www.youtube.com/watch?v=LGGo6bIuj8w
 *** Notes: This video presentation is a basic overview of the framework.
 ** "All your cores are belong to us":http://www.youtube.com/watch?v=GyHXLIHtPDM
-*** Notes: This video presentation by "Concurix":http://concurix.com/ demonstrates how they used their tools to improve Erlang performance, and their use of Chicago Boss. 
+*** Notes: This video presentation by "Concurix":http://concurix.com/ demonstrates how they used their tools to improve Erlang performance, and their use of Chicago Boss.
+** "A Trip to the New Wild Wild West with ChicagoBoss - Berner Setterwall (PDF slides)":https://www.erlang-factory.com/upload/presentations/853/EUC2013-berner-chicagobossnewwww.pdf
+*** Erlang User Conference 2013. Video coming soon
 
 h1. Interviews
 
