@@ -37,7 +37,14 @@ To create a new `helloworld` project, type:
 
 # Windows-specific notes
 
-`start-server.bat` replaces `./init-dev.sh` on Windows, a Windows Erlang window will open where you can type all ChicagoBoss commands. 
+`start-server.bat` replaces `./init-dev.sh` on Windows, a Windows Erlang window will open where you can type all ChicagoBoss commands. Also make sure in your boss.config file located in your project directory (helloworld), has the correct path.
+Example:
+~~~
+[{boss, [
+    {path, "../ChicagoBoss-0.8.7"}, %%Note the /ChicagoBoss-0.8.7 not /ChicagoBoss-0.8
+    {applications, [helloworld]},
+    {assume_locale, "en"},
+~~~
 
 In the command prompt, `rebar compile` works due to the `rebar.cmd` in the `helloworld` and ChicagoBoss directory.
 
