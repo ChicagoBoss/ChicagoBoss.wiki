@@ -679,7 +679,7 @@ login('GET', []) ->
 <pre>
 login('POST', []) ->
     Name = Req:post_param("name"),
-    case boss_db:find(ward_boss, [{name, Name}], 1) of
+    case boss_db:find(ward_boss, [{name, Name}], [{limit,1}]) of
         [WardBoss] ->
             case WardBoss:check_password(Req:post_param("password")) of
                 true ->
