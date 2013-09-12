@@ -5,9 +5,12 @@ _Step 2._ Download Chicago Boss and extract the archive.
 _Step 3._ Get thee to a terminal
 
     cd ChicagoBoss
+    # if you downloaded from GitHub...
     ./rebar get-deps # only needed if you downloaded from GitHub
     ./rebar compile
-    make
+    # if you downloaded from chicagoboss.org
+    make # actually this just runs the ./rebar commands above
+
     make app PROJECT=rahm
     cd ../rahm
 
