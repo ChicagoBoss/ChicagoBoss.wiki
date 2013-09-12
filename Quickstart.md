@@ -6,7 +6,7 @@ _Step 3._ Get thee to a terminal
 
     cd ChicagoBoss
     # if you downloaded from GitHub...
-    ./rebar get-deps # only needed if you downloaded from GitHub
+    ./rebar get-deps 
     ./rebar compile
     # if you downloaded from chicagoboss.org
     make # actually this just runs the ./rebar commands above
