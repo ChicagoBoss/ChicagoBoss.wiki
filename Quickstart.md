@@ -28,7 +28,7 @@ _Step 5._ Start the development server
 
     ./init-dev.sh
 
-_Step 6._ Try it out in a web browser: `[http://localhost:8001/greeting/hello](http://localhost:8001/greeting/hello)`
+_Step 6._ Try it out in a web browser: [http://localhost:8001/greeting/hello](http://localhost:8001/greeting/hello)
 
 _Step 7._ Stop the development server
 
