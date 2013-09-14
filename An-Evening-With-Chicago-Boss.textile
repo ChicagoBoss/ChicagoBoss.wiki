@@ -535,7 +535,7 @@ Now open a new file called <span class="code">view/voter/view.html</span>, and p
 
 <p>Here we're applying Django's <span class="code">linebreaksbr</span> filter to the Notes and Address, which just adds HTML breaks in the appropriate places.</p>
 
-<p>All that's left is the controller glue. Add this function to the end of <span class="code">voter_controller.erl</span>:</p>
+<p>All that's left is the controller glue. Add this function to the end of <span class="code">evening_voter_controller.erl</span>:</p>
 
 <pre>
 view('GET', [VoterId]) ->
@@ -666,7 +666,7 @@ Password:<br />
 -compile(export_all).
 </pre>
 
-(Nothing different from what we saw in <span class="code">voter_controller.erl</span>.) Now add the following to <span class="code">controller/user_controller.erl</span>:
+(Nothing different from what we saw in <span class="code">evening_voter_controller.erl</span>.) Now add the following to <span class="code">controller/user_controller.erl</span>:
 
 <pre>
 login('GET', []) ->
@@ -737,7 +737,7 @@ user_lib:hash_for("Bathhouse John", "password").
 <a name="login-info"></a>
 <h3>II.9. How To Actually Use Log-In Information</h3>
 
-<p>First things first: protect the voter list! Open up <span class="code">controller/voter_controller.erl</span> and add this as the first function:</p>
+<p>First things first: protect the voter list! Open up <span class="code">controller/evening_voter_controller.erl</span> and add this as the first function:</p>
 
 <pre>
 before_(_) ->
@@ -782,7 +782,7 @@ require_login(Req) ->
 <p>How The Kids, {{ ward_boss.name }}?</p>
 </pre>
 
-<p>All that's left is the glue code. Open up <span class="code">controller/voter_controller.erl</span> and change the list function to:</p>
+<p>All that's left is the glue code. Open up <span class="code">controller/evening_voter_controller.erl</span> and change the list function to:</p>
 
 <pre>
 list('GET', [], WardBoss) ->
@@ -841,7 +841,7 @@ validation_tests() ->
 
 <p>That's all we need to do in the model. If any of these tests fail, we'll get a list of errors when trying to save the record.</p>
 
-<p>Finally, we modify the controller code, <span class="code">controller/voter_controller.erl</span>. Add this:</p>
+<p>Finally, we modify the controller code, <span class="code">controller/evening_voter_controller.erl</span>. Add this:</p>
 
 <pre>
 register('GET', [], WardBoss) ->
@@ -885,7 +885,7 @@ register('POST', [], WardBoss) ->
 <p><a href="/voter/register">Register a new voter</a></p>
 </pre>
 
-<p>Save and close. Next open up <span class="code">controller/voter_controller.erl</span>. Rip out the current implementation of <span class="code">list</span> and replace it with:</p>
+<p>Save and close. Next open up <span class="code">controller/evening_voter_controller.erl</span>. Rip out the current implementation of <span class="code">list</span> and replace it with:</p>
 
 <pre>
 list('GET', [], WardBoss) ->
@@ -935,7 +935,7 @@ logout('GET', []) ->
 
 <p>We don't worry too much about migrating the data because Chicago Boss will automatically fill in blanks on the old data next time a particular record retrieved (and drop obsolete fields next time a particular record is updated). We might end up with some weird Year 0 values in existing data, but we can deal.</p>
 
-<p>Anyway, attributes that end in "Time" are treated specially; instead of passing a String to <span class="code">new</span>, we need to pass in either a DateTime tuple or an <span class="code">erlang:now()</span> object. Let's modify the call to <span class="code">voter:new</span> in order to use <span class="code">erlang:now()</span> as the last argument. Open up <span class="code">controller/voter_controller.erl</span> and change these lines:
+<p>Anyway, attributes that end in "Time" are treated specially; instead of passing a String to <span class="code">new</span>, we need to pass in either a DateTime tuple or an <span class="code">erlang:now()</span> object. Let's modify the call to <span class="code">voter:new</span> in order to use <span class="code">erlang:now()</span> as the last argument. Open up <span class="code">controller/evening_voter_controller.erl</span> and change these lines:
 
 <pre>
     Voter = voter:new(id, Req:post_param("first_name"), Req:post_param("last_name"),
@@ -980,7 +980,7 @@ logout('GET', []) ->
 
 <p>Notice the <span class="code">date</span> filter applied to <span class="code">voter.creation_time</span>. This filter makes our lives a hundred times easier in terms of generating an RFC-822 timestamp, so I kind of lied when I said we didn't have fancy RSS generation tools.</p>
 
-<p>Now we just need to get it glued up. Open up <span class="code">controller/voter_controller.erl</span> and add an action. For now we won't worry about authentication since most RSS feeds are pretty much a secret anyhow.</p>
+<p>Now we just need to get it glued up. Open up <span class="code">controller/evening_voter_controller.erl</span> and add an action. For now we won't worry about authentication since most RSS feeds are pretty much a secret anyhow.</p>
 
 <pre>
 rss('GET', []) ->
