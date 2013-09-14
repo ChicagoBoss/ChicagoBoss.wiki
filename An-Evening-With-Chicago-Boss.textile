@@ -437,7 +437,7 @@ cd cb_admin
 <a name="view"></a>
 <h4>II.6.2. View</h4>
 
-<p>Now let's build a little interface of our own. Create a directory in <span class="code">View</span> called <span class="code">voter</span>, and open up a new file called <span class="code">view/voter/list.html</span>.
+<p>Now let's build a little interface of our own. Create a directory in <span class="code">src/view</span> called <span class="code">voter</span>, and open up a new file called <span class="code">view/voter/list.html</span>.
 
 <p>This file will be a template written in the <a href="http://www.djangoproject.com/documentation/0.96/templates/">Django Template Language</a>. Let's put a dumb little list into our template:</p>
 
@@ -454,10 +454,10 @@ cd cb_admin
 <a name="controller"></a>
 <h4>II.6.3. Controller</h4>
 
-<p>Now all we need is some glue code: the controller. Open up a new file called <span class="code">controller/voter_controller.erl</span> and put the following lines into it:</p>
+<p>Now all we need is some glue code: the controller. Open up a new file called <span class="code">src/controller/evening_voter_controller.erl</span> and put the following lines into it:</p>
 
 <pre>
--module(voter_controller, [Req]).
+-module(evening_voter_controller, [Req]).
 -compile(export_all).
 
 list('GET', []) ->
@@ -468,7 +468,7 @@ list('GET', []) ->
     <p>Let's talk about each of these lines in order:</p>
 
 <pre>
--module(voter_controller, [Req]).
+-module(evening_voter_controller, [Req]).
 </pre>
 
 <p>Controllers are parameterized modules that take a single parameter called <span class="code">Req</span>. <span class="code">Req</span> is a <a href="http://github.com/rklophaus/SimpleBridge">SimpleBridge HTTP Request Object</a> that gives us access to useful stuff like POST parameters, cookies, headers, etc. We don't need <span class="code">Req</span> in this example but it will come in mega-handy later on.</p>
