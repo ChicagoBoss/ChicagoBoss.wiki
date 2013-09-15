@@ -659,14 +659,14 @@ Password:<br />
 
 <p>(If you have a flair for design, I'm sure you can do better.) Note that we have a hidden field here for redirecting the user; this is useful in cases where we want to redirect the user depending on how they arrived at the log-in page. Save and close.</p>
 
-<p>Now it's time for the glue code: the controller. For starters, let's make a function for the <span class="code">login</span> action. We'll make use of Erlang's pattern-matching to distinguish the case when the user is loading the log-in page and when they're sending us log-in data. To get started, open a new file called <span class="code">controller/user_controller.erl</span> and add this at the top:</p>
+<p>Now it's time for the glue code: the controller. For starters, let's make a function for the <span class="code">login</span> action. We'll make use of Erlang's pattern-matching to distinguish the case when the user is loading the log-in page and when they're sending us log-in data. To get started, open a new file called <span class="code">controller/evening_user_controller.erl</span> and add this at the top:</p>
 
 <pre>
--module(user_controller, [Req]).
+-module(evening_user_controller, [Req]).
 -compile(export_all).
 </pre>
 
-(Nothing different from what we saw in <span class="code">evening_voter_controller.erl</span>.) Now add the following to <span class="code">controller/user_controller.erl</span>:
+(Nothing different from what we saw in <span class="code">evening_voter_controller.erl</span>.) Now add the following to <span class="code">controller/evening_user_controller.erl</span>:
 
 <pre>
 login('GET', []) ->
@@ -909,7 +909,7 @@ list('GET', [], WardBoss) ->
 <p>How The Kids, {{ ward_boss.name }}? (<a href="/user/logout">Quick, Log Me Out!</a>)</p>
 </pre>
 
-<p>The log-out link will just reset the user's cookies and redirect somewhere, so we don't need a new template file for it. Let's pop open <span class="code">controller/user_controller.erl</span> and add a new function:</p>
+<p>The log-out link will just reset the user's cookies and redirect somewhere, so we don't need a new template file for it. Let's pop open <span class="code">controller/evening_user_controller.erl</span> and add a new function:</p>
 
 <pre>
 logout('GET', []) ->
