@@ -750,9 +750,11 @@ before_(_) ->
 <p>From:</p>
 <pre>
 list('GET', []) ->
+view('GET', [VoterId]) ->
 </pre>
 <p>To:</p>
 <pre>
+list('GET', [], WardBoss) ->
 view('GET', [VoterId], WardBoss) ->
 </pre>
 
