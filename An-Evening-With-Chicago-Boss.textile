@@ -749,7 +749,7 @@ before_(_) ->
 <p>So to ensure <span class="code">before_</span> is invoked, we need to modify the actions to take a third argument. Modify the controller's function definitions like so:</span>
 <p>From:</p>
 <pre>
-list('GET', [], WardBoss) ->
+list('GET', []) ->
 </pre>
 <p>To:</p>
 <pre>
