@@ -915,14 +915,14 @@ list('GET', [], WardBoss) ->
 
 <pre>
 logout('GET', []) ->
-    {redirect, "/",
+    {redirect, "/user/login",
         [ mochiweb_cookies:cookie("user_id", "", [{path, "/"}]),
             mochiweb_cookies:cookie("session_id", "", [{path, "/"}]) ]}.
 </pre>
 
-<p>That will redirect to the homepage and blank out the credential cookies. Go ahead and try it out. Refresh the voter list page (<code>/voter/list</code>) and click "Quick, Log Me Out!"</p>
+<p>That will redirect to the login page and blank out the credential cookies. Go ahead and try it out. Refresh the voter list page (<code>/voter/list</code>) and click "Quick, Log Me Out!"</p>
 
-<p>Ah, back to the home page. I guess that nearly concludes our guided tour. At this point we have a full-fledged log-in app. Now all we need is some kind of RSS feed...</p>
+<p>Ah, back to the login page. I guess that nearly concludes our guided tour. At this point we have a full-fledged log-in app. Now all we need is some kind of RSS feed...</p>
 
 <a name="rss-feed"></a>
 <h3>II.12. How To Implement an RSS feed</h3>
