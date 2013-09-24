@@ -471,7 +471,7 @@ list('GET', []) ->
 -module(evening_voter_controller, [Req]).
 </pre>
 
-<p>Controllers are parameterized modules that take a single parameter called <span class="code">Req</span>. <span class="code">Req</span> is a <a href="http://github.com/rklophaus/SimpleBridge">SimpleBridge HTTP Request Object</a> that gives us access to useful stuff like POST parameters, cookies, headers, etc. We don't need <span class="code">Req</span> in this example but it will come in mega-handy later on.</p>
+<p>Controllers are parameterized modules that take a single parameter called <span class="code">Req</span>. <span class="code">Req</span> is a <a href="http://github.com/nitrogen/simple_bridge">SimpleBridge HTTP Request Object</a> that gives us access to useful stuff like POST parameters, cookies, headers, etc. We don't need <span class="code">Req</span> in this example but it will come in mega-handy later on.</p>
 
 <pre>
 -compile(export_all).
