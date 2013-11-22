@@ -8,6 +8,7 @@ h3. Tutorials
 * "To-Do example using Spine.js":http://sebastianhoitz.github.com/programming/2012/01/28/spinejs-and-chicago-boss/
 * "EUnit testing with Chicago Boss":http://www.freemindsystems.com/blog/post/eunit-testing-with-erlang-and-chicago-boss
 * "ErlChat, a simple chat server":http://zianet.dk/blog/2011/12/13/erlchat-a-simple-chat-server-written-in-chicago-boss-a-web-framework-for-erlang/
+* "60 min tutorial from a Rails perspective":http://joaomilho.github.io/blog/2013/11/21/pet-project-with-erlangs-chicago-boss/
 
 h3. Developing With ChicagoBoss
 * [[Installation]]
