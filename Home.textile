@@ -1,6 +1,7 @@
 h2. Table of Contents
 
 * [[Roadmap]]
+* [[ChangeLog 0.8.8]]
 
 h3. Tutorials
 * *"Chicago Boss: A Rough Introduction":http://www.chicagoboss.org/tutorial.pdf* (The Official Tutorial - V. 0.7.0)
