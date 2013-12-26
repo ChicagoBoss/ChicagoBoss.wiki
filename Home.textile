@@ -1,7 +1,6 @@
 h2. Table of Contents
 
 * [[Roadmap]]
-* [[ChangeLog 0.8.8]]
 
 h3. Tutorials
 * *"Chicago Boss: A Rough Introduction":http://www.chicagoboss.org/tutorial.pdf* (The Official Tutorial - V. 0.7.0)
@@ -55,3 +54,6 @@ h3. Community
 
 h3. Benchmarks/Performance
 * "TechEmpower - Web Framework Benchmarks":http://www.techempower.com/benchmarks/
+
+h3. Version history
+* [[ChangeLog 0.8.8]]
