@@ -5,6 +5,8 @@ First you can run it on port 8001 and have your load balancer route from port 80
 If you want to run on port 80 there are a number of ways to do it, this document from the Yaws web site will prove helpful
 
 http://hyber.org/privbind.yaws
+
+
 I use these iptables commands to let me map port 80 to boss's 8001
 ````
    iptables -A INPUT -i eth0 -p tcp --dport 80 -j ACCEPT
