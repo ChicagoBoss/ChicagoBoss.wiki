@@ -14,6 +14,7 @@ h3. Developing With ChicagoBoss
 * [[Installation]]
 * [[Configuration]]
 * [[Quickstart]]
+* [[Setting up Postgresql|Postgresql]]
 * "API":http://chicagoboss.org/api.html
 * [[Upgrades]]
 * [[Windows instructions]]
@@ -36,7 +37,6 @@ h3. Apps Built With ChicagoBoss
 
 h3. Deploying
 * [[Running on Port 80]]
-
 * [[Deploy]] on stand alone servers.
 * "Asset Pipeline":https://github.com/cstar/cb_asset_pipeline
 * "Boss on Amazon":http://imperialwicket.com/the-mob
