@@ -4,7 +4,6 @@
 * "IDEA Systems":http://www.idea.cz/
 * "KIWIS Web Intelligence":http://www.kiwis.cz/
 * "Marketing Exchange":http://is.mar-ex.eu/
-* "Code Vault":http://cdv.lt/
 * "NotNot":https://notnot.sejo-it.be/
 * "Concurix":http://www.concurix.com
 * "Streamfile":https://www.streamfile.com
