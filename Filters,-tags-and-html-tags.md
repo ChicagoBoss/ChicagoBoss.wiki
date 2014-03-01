@@ -43,7 +43,7 @@ Content:
     my_reverse(Value) ->
          list_to_binary(lists:reverse(binary_to_list(Value))).
     %
-    % "foo"|my_reverse   => "foo"
+    % "foo"|my_reverse   => "oof"
 
 Now that I had all these pieces of code together, I wanted to see how they work:
 Pick a simple view and paste these lines in …
@@ -52,17 +52,17 @@ Pick a simple view and paste these lines in …
       <tr>
          <td>Filter:</td>
          <td>{{ "Hello world"|my_reverse }}</td>
-         <td>&#123;&#123; "Hello world"|my_reverse  &#125;&#125;</td>
+         <td>{{ "Hello world"|my_reverse }}</td>
       </tr>
       <tr>
          <td>HTML_TAG</td>
          <td>{% select_tag %}</td>
-         <td>&#123;&#37; select_tag &#37;&#125;</td>
+         <td>{% select_tag %}</td>
       </tr>
       <tr>
          <td>Custom Tag</td>
          <td>{% reverse string="hello by custom tag" %}</td>
-         <td>&#123;&#37; reverse string="hello by custom tag" &#37;&#125;</td>
+         <td>{% reverse string="hello by custom tag" %}</td>
       </tr>
     </table>
 
