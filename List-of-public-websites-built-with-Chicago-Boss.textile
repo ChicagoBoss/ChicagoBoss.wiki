@@ -7,3 +7,4 @@
 * "NotNot":https://notnot.sejo-it.be/
 * "Concurix":http://www.concurix.com
 * "Streamfile":https://www.streamfile.com
+* "Erlang Factory":http://www.erlang-factory.com/
