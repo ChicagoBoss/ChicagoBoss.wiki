@@ -2,7 +2,7 @@ h1. Comparison of Erlang Web Frameworks
 
 h2. Features
 
-||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."N2O":http://synrc.com/framework/web|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
+||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."N2O":http://synrc.com/apps/n2o/doc/web/|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
 |\8.ARCHITECTURE|
 |Event-driven           |-|y|-|-|y|y|y|
 |Data model             |-|y|y|y|y|-|y|
