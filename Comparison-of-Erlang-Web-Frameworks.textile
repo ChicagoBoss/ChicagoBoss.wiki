@@ -32,7 +32,7 @@ h2. More Features
 |Translations|en|en|en|en|en|en|en, de, es, et, fr, nl, pl, ru, tr, zh|
 |Automatic language selection|-|y|-|-|-|-|y|
 |\8.JAVASCRIPT|
-|JavaScript generation      |-|-|-|-|y|-|-|
+|JavaScript generation      |-|-|-|-|y|-|y|
 |JSON generation      |-|y|-|-|y|y|y|
 |Built-in Comet       |-|y|-|-|y|y|y|
 |Built-in Websocket   |-|y|-|-|y|-|y|
@@ -49,8 +49,8 @@ h2. More Features
 |PDF/EPS previews|-|-|-|-|-|-|y|
 |Elixir/Joxa samples|-|-|-|-|y|-|-|
 |Session Security AES/RIPEMD|-|-|-|-|y|-|-|
-|REST|-|-|-|-|y|-|-|
-|FB/G+/Twitter/Github/MS Login|-|-|-|-|y|-|-|
+|REST|-|-|-|-|y|-|y|
+|FB/G+/Twitter/Github/MS Login|-|-|-|-|y|-|y|
 
 h2. Technologies
 
@@ -85,11 +85,11 @@ h2. Maturity
 
 ||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."N2O":http://synrc.com/framework/web|_."Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
 |\8.PROJECT|
-|# Code commits|"~30":http://github.com/davebryson/beepbeep/commits/master|"~1000":http://github.com/evanmiller/ChicagoBoss/commits/master|"~720":http://bitbucket.org/etc/erlang-web/|"~200":http://github.com/yariv/erlyweb/commits/master|"~500":https://github.com/5HT/n2o/commits/master|"~1000":https://github.com/nitrogen/nitrogen/commits/master|"~3500":https://github.com/zotonic/zotonic|
-|# Contributors|3|23|?|1|8|33|22|
+|# Code commits|"~30":http://github.com/davebryson/beepbeep/commits/master|"~1000":http://github.com/evanmiller/ChicagoBoss/commits/master|"~720":http://bitbucket.org/etc/erlang-web/|"~200":http://github.com/yariv/erlyweb/commits/master|"~500":https://github.com/5HT/n2o/commits/master|"~1000":https://github.com/nitrogen/nitrogen/commits/master|"~4500":https://github.com/zotonic/zotonic|
+|# Contributors|3|23|?|1|8|33|32|
 |# List subscribers|?|"~80":http://groups.google.com/group/chicagoboss|?|"~350":http://groups.google.com/group/erlyweb|"~470":http://groups.google.com/group/nitrogenweb|"~470":http://groups.google.com/group/nitrogenweb|"~275":http://groups.google.com/group/zotonic-users|
 |Bug tracker?|no|"yes":/projects/chicagoboss/issues|"yes":http://sourceforge.net/tracker/?group_id=231549|"yes":http://code.google.com/p/erlyweb/issues/list|"yes":https://github.com/5HT/n2o/issues|"yes":https://github.com/nitrogen/nitrogen/issues|"yes":https://github.com/zotonic/zotonic/issues|
 |\8.HISTORY|
 |First release |2009|2010|2008|2006|2013|2008|2009|
-|Latest release|2009|2013|2009|2008|2013|2012|2013|
-|Newest version|?   |"0.8.7":http://chicagoboss.org/ChicagoBoss-0.8.7.tar.gz|"1.4.1":http://www.erlang-web.org/download.html|"0.7.1":http://www.erlyweb.org/|"0.10.0":http://synrc.com/framework/web|"2.1.0":http://nitrogenproject.com/downloads|"0.9.2":http://zotonic.com/download|
+|Latest release|2009|2013|2009|2008|2013|2012|2014|
+|Newest version|?   |"0.8.7":http://chicagoboss.org/ChicagoBoss-0.8.7.tar.gz|"1.4.1":http://www.erlang-web.org/download.html|"0.7.1":http://www.erlyweb.org/|"0.10.0":http://synrc.com/framework/web|"2.1.0":http://nitrogenproject.com/downloads|"0.10.1":http://zotonic.com/download|
