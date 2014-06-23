@@ -1,95 +1,99 @@
 h1. Comparison of Erlang Web Frameworks
 
+Some frameworks are no longer maintained and removed from this overview:
+
+ * _."BeepBeep":http://github.com/davebryson/beepbeep
+
 h2. Features
 
-||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."N2O":http://synrc.com/apps/n2o/doc/web/|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
+||_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."N2O":http://synrc.com/apps/n2o/doc/web/|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
 |\8.ARCHITECTURE|
-|Event-driven           |-|y|-|-|y|y|y|
-|Data model             |-|y|y|y|y|-|y|
-|View/Controller (web)  |y|y|y|y|y|y|y|
-|View/Controller (email)|-|y|-|-|-|-|y|
+|Event-driven           |y|-|-|y|y|y|
+|Data model             |y|y|y|y|-|y|
+|View/Controller (web)  |y|y|y|y|y|y|
+|View/Controller (email)|y|-|-|-|-|y|
 |\7.DEVELOPMENT|
-|Admin interface        |-|y|-|-|y|-|y|
-|Automatic recompile    |-|y|-|y|y|y|y|
+|Admin interface        |y|-|-|y|-|y|
+|Automatic recompile    |y|-|y|y|y|y|
 |Framework for
-functional tests        |-|y|-|-|-|-|-|
+functional tests        |y|-|-|-|-|-|
 |\8.PRODUCTION|
-|Error logging          |-|y|y|y|y|y|y|
-|Hot code upgrades      |-|y|-|-|y|y|y|
+|Error logging          |y|y|y|y|y|y|
+|Hot code upgrades      |y|-|-|y|y|y|
 
 h2. More Features
 
-||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."N2O":http://synrc.com/framework/web|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
+||_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."N2O":http://synrc.com/framework/web|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
 |\8.DATA MODEL|
-|Code generation    |n/a|y|-|y|no|n/a|-|
-|Data validation    |n/a|y|y|y|y|n/a|y|
-|EDoc generation    |n/a|y|-|-|-|n/a|y|
+|Code generation    |y|-|y|no|n/a|-|
+|Data validation    |y|y|y|y|n/a|y|
+|EDoc generation    |y|-|-|-|n/a|y|
 |\8.I18N/L10N|
-|Template localization|-|y|y|-|-|y|
-|UTF-8 in Erlang code |-|y|-|-|-|-|y|
-|Multilingual data|-|-|-|-|-|-|y|
-|Support for RTL languages|-|-|-|-|-|-|y|
-|Translations|en|en|en|en|en|en|en, de, es, et, fr, nl, pl, ru, tr, zh|
-|Automatic language selection|-|y|-|-|-|-|y|
+|Template localization|y|y|-|-|y|
+|UTF-8 in Erlang code |y|-|-|-|-|y|
+|Multilingual data|-|-|-|-|-|y|
+|Support for RTL languages|-|-|-|-|-|y|
+|Translations|en|en|en|en|en|en, de, es, et, fr, nl, pl, ru, tr, zh|
+|Automatic language selection|y|-|-|-|-|y|
 |\8.JAVASCRIPT|
-|JavaScript generation      |-|-|-|-|y|y|y|
-|JSON generation      |-|y|-|-|y|y|y|
-|Built-in Comet       |-|y|-|-|y|y|y|
-|Built-in Websocket   |-|y|-|-|y|-|y|
-|JS form validation   |-|-|-|-|-|y|y|
-|Server form validation|-|-|-|-|-|y|y|
+|JavaScript generation      |-|-|-|y|y|y|
+|JSON generation      |y|-|-|y|y|y|
+|Built-in Comet       |y|-|-|y|y|y|
+|Built-in Websocket   |y|-|-|y|-|y|
+|JS form validation   |-|-|-|-|y|y|
+|Server form validation|-|-|-|-|y|y|
 |\8.MOBILE|
-|User agent categorization|-|-|-|-|-|-|y|
-|User agent specific templates|-|-|-|-|-|-|y|
+|User agent categorization|-|-|-|-|-|y|
+|User agent specific templates|-|-|-|-|-|y|
 |\8.OTHER|
-|Module system|-|-|-|-|-|-|y|
-|Virtual Hosts|-|-|-|-|-|-|y|
-|Pluggable Access Control|-|?|-|-|y|-|y|
-|Automatic media resize|-|-|-|-|y|-|y|
-|PDF/EPS previews|-|-|-|-|-|-|y|
-|Elixir/Joxa samples|-|-|-|-|y|-|-|
-|Session Security AES/RIPEMD|-|-|-|-|y|-|-|
-|REST|-|-|-|-|y|-|y|
-|FB/G+/Twitter/Github/MS Login|-|-|-|-|y|-|y|
+|Module system|-|-|-|-|-|y|
+|Virtual Hosts|-|-|-|-|-|y|
+|Pluggable Access Control|?|-|-|y|-|y|
+|Automatic media resize|-|-|-|y|-|y|
+|PDF/EPS previews|-|-|-|-|-|y|
+|Elixir/Joxa samples|-|-|-|y|-|-|
+|Session Security AES/RIPEMD|-|-|-|y|-|-|
+|REST|-|-|-|y|-|y|
+|FB/G+/Twitter/Github/MS Login|-|-|-|y|-|y|
 
 h2. Technologies
 
-||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."N2O":http://synrc.com/framework/web/|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
+||_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."N2O":http://synrc.com/framework/web/|_.    "Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
 |\8.DATABASES|
-|"CouchDB":http://couchdb.apache.org/                |n/a|-|y|-|-|n/a|-|
-|"Mnesia":http://en.wikipedia.org/wiki/Mnesia        |n/a|y|y|y|y|n/a|-|
-|"MongoDB":http://www.mongodb.org/                   |n/a|y|-|-|-|n/a|-|
-|"MySQL":http://en.wikipedia.org/wiki/MySQL          |n/a|y|-|y|-|n/a|-|
-|"PostgreSQL":http://en.wikipedia.org/wiki/PostgreSQL|n/a|y|-|y|-|n/a|y|
-|"Riak":http://wiki.basho.com/                       |n/a|y|-|-|y|n/a|-|
-|"KAI":http://kai.sf.net/                            |n/a|-|-|-|y|n/a|-|
-|"Tokyo Tyrant":http://1978th.net/tokyotyrant/       |n/a|y|-|-|-|n/a|-|
+|"CouchDB":http://couchdb.apache.org/                |-|y|-|-|n/a|-|
+|"Mnesia":http://en.wikipedia.org/wiki/Mnesia        |y|y|y|y|n/a|-|
+|"MongoDB":http://www.mongodb.org/                   |y|-|-|-|n/a|-|
+|"MySQL":http://en.wikipedia.org/wiki/MySQL          |y|-|y|-|n/a|-|
+|"PostgreSQL":http://en.wikipedia.org/wiki/PostgreSQL|y|-|y|-|n/a|y|
+|"Riak":http://wiki.basho.com/                       |y|-|-|y|n/a|-|
+|"KAI":http://kai.sf.net/                            |-|-|-|y|n/a|-|
+|"Tokyo Tyrant":http://1978th.net/tokyotyrant/       |y|-|-|-|n/a|-|
 |\8.TEMPLATES|
-|"ErlyDTL":http://code.google.com/p/erlydtl/         |y|y|y|-|y|-|y|
-|"ErlTL":http://erlyweb.org/doc/erltl.html           |-|-|-|y|-|-|-|
-|"WPart":http://wiki.erlang-web.org/WPartTemplates   |-|-|y|-|-|-|-|
-|"Nitrogen records":http://nitrogenproject.com/doc/elements.html|-|-|-|-|y|y|-|
+|"ErlyDTL":http://code.google.com/p/erlydtl/         |y|y|-|y|-|y|
+|"ErlTL":http://erlyweb.org/doc/erltl.html           |-|-|y|-|-|-|
+|"WPart":http://wiki.erlang-web.org/WPartTemplates   |-|y|-|-|-|-|
+|"Nitrogen records":http://nitrogenproject.com/doc/elements.html|-|-|-|y|y|-|
 |\8.CONTAINER|
-|"EWGI":http://github.com/skarab/ewgi                         |-|-|y|-|-|-|-|
-|"SimpleBridge":http://github.com/nitrogen/simple_bridge      |-|y|-|-|-|y|-|
-|"Webmachine":http://bitbucket.org/justin/webmachine/wiki/Home|-|-|-|-|-|y|y|
-|"nanoBridge"|-|-|-|-|-|y|y|
+|"EWGI":http://github.com/skarab/ewgi                         |-|y|-|-|-|-|
+|"SimpleBridge":http://github.com/nitrogen/simple_bridge      |y|-|-|-|y|-|
+|"Webmachine":http://bitbucket.org/justin/webmachine/wiki/Home|-|-|-|-|y|y|
+|"nanoBridge"|-|-|-|-|y|-|
 |\8.SERVERS|
-|"Cowboy":https://github.com/extend/cowboy                    |-|y|-|-|y|y|-|
-|"Inets":http://www.erlang.org/doc/apps/inets/users_guide.html|-|-|y|-|-|y|-|
-|"Misultin \(deprecated\)":https://github.com/ostinelli/misultin|-|y|-|-|-|-|-|
-|"Mochiweb":https://github.com/mochi/mochiweb                 |y|y|-|-|-|y|y|
-|"Yaws":http://yaws.hyber.org/                                |-|-|y|y|-|y|-|
+|"Cowboy":https://github.com/extend/cowboy                    |y|-|-|y|y|-|
+|"Inets":http://www.erlang.org/doc/apps/inets/users_guide.html|-|y|-|-|y|-|
+|"Misultin \(deprecated\)":https://github.com/ostinelli/misultin|y|-|-|-|-|-|
+|"Mochiweb":https://github.com/mochi/mochiweb                 |y|-|-|-|y|y|
+|"Yaws":http://yaws.hyber.org/                                |-|y|y|-|y|-|
 
 h2. Maturity
 
-||_."BeepBeep":http://github.com/davebryson/beepbeep|_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."N2O":http://synrc.com/framework/web|_."Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
+||_.Chicago Boss|_."Erlang Web":http://www.erlang-web.org/|_."ErlyWeb":http://www.erlyweb.org/|_."N2O":http://synrc.com/framework/web|_."Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
 |\8.PROJECT|
-|# Code commits|"~30":http://github.com/davebryson/beepbeep/commits/master|"~1000":http://github.com/evanmiller/ChicagoBoss/commits/master|"~720":http://bitbucket.org/etc/erlang-web/|"~200":http://github.com/yariv/erlyweb/commits/master|"~500":https://github.com/5HT/n2o/commits/master|"~1000":https://github.com/nitrogen/nitrogen/commits/master|"~4500":https://github.com/zotonic/zotonic|
-|# Contributors|3|23|?|1|8|33|32|
-|# List subscribers|?|"~80":http://groups.google.com/group/chicagoboss|?|"~350":http://groups.google.com/group/erlyweb|"~470":http://groups.google.com/group/nitrogenweb|"~470":http://groups.google.com/group/nitrogenweb|"~275":http://groups.google.com/group/zotonic-users|
+|# Code commits|"~1000":http://github.com/evanmiller/ChicagoBoss/commits/master|"~720":http://bitbucket.org/etc/erlang-web/|"~200":http://github.com/yariv/erlyweb/commits/master|"~500":https://github.com/5HT/n2o/commits/master|"~1000":https://github.com/nitrogen/nitrogen/commits/master|"~4500":https://github.com/zotonic/zotonic|
+|# Contributors|23|?|1|8|33|32|
+|# List subscribers|"~80":http://groups.google.com/group/chicagoboss|?|"~350":http://groups.google.com/group/erlyweb|"~470":http://groups.google.com/group/nitrogenweb|"~470":http://groups.google.com/group/nitrogenweb|"~275":http://groups.google.com/group/zotonic-users|
 |Bug tracker?|no|"yes":/projects/chicagoboss/issues|"yes":http://sourceforge.net/tracker/?group_id=231549|"yes":http://code.google.com/p/erlyweb/issues/list|"yes":https://github.com/5HT/n2o/issues|"yes":https://github.com/nitrogen/nitrogen/issues|"yes":https://github.com/zotonic/zotonic/issues|
 |\8.HISTORY|
-|First release |2009|2010|2008|2006|2013|2008|2009|
-|Latest release|2009|2014|2009|2008|2013|2013|2014|
-|Newest version|?   |"0.8.13":http://chicagoboss.org/ChicagoBoss-0.8.13.tar.gz|"1.4.1":http://www.erlang-web.org/download.html|"0.7.1":http://www.erlyweb.org/|"0.10.0":http://synrc.com/framework/web|"2.2.2":http://nitrogenproject.com/downloads|"0.10.1":http://zotonic.com/download|
+|First release |2010|2008|2006|2013|2008|2009|
+|Latest release||2014|2009|2008|2013|2013|2014|
+|Newest version|"0.8.13":http://chicagoboss.org/ChicagoBoss-0.8.13.tar.gz|"1.4.1":http://www.erlang-web.org/download.html|"0.7.1":http://www.erlyweb.org/|"0.10.0":http://synrc.com/framework/web|"2.2.2":http://nitrogenproject.com/downloads|"0.10.1":http://zotonic.com/download|
