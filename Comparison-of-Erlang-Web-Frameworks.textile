@@ -88,11 +88,11 @@ h2. Technologies
 |"EWGI":http://github.com/skarab/ewgi                         |-|y|-|-|-|
 |"SimpleBridge":http://github.com/nitrogen/simple_bridge      |y|-|-|y|-|
 |"Webmachine":http://bitbucket.org/justin/webmachine/wiki/Home|-|-|-|y|y|
-|"nanoBridge"                                                 |-|-|-|y|-|
+|nanoBridge                                                   |-|-|-|y|-|
 |\8.SERVERS|
 |"Cowboy":https://github.com/extend/cowboy                    |y|-|y|y|-|
 |"Inets":http://www.erlang.org/doc/apps/inets/users_guide.html|-|y|-|y|-|
-|"Misultin \(deprecated\)":https://github.com/ostinelli/misultin|y|-|-|-|-|
+|"Misultin (deprecated)":https://github.com/ostinelli/misultin|y|-|-|-|-|
 |"Mochiweb":https://github.com/mochi/mochiweb                 |y|-|-|y|y|
 |"Yaws":http://yaws.hyber.org/                                |-|y|-|y|-|
 
