@@ -986,8 +986,10 @@ logout('GET', []) ->
 
 <pre>
 rss('GET', []) ->
-    Voters = boss_db:find(voter, [], 20, 0, creation_time, num_descending),
-    {ok, [{voters, Voters}]}.
+    Voters = boss_db:find(voter, [], [{limit,20},
+    {offset,0},{order_by,creation_time},{descending,true}]),
+    {ok, [{voters, Voters}], [{"Content-Type", "application/rss+xml"}]}.
+
 </pre>
 
 <p>Internally, dates are stored as integers, so we want to sort numerically (i.e. <span class="code">num_descending</span>). This is the most complicated call to <span class="code">boss_db:find</span> that we've yet seen, but you can find the full documentation for it over in the <a href="http://www.chicagoboss.org/api.html">Chicago Boss API docs</a>.</p>
