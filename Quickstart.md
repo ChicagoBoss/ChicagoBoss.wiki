@@ -5,7 +5,7 @@ Please read kerl documents for easy setup and maintenance
 
 _Step 2._ Download Chicago Boss and extract the archive.
 
-_Step 3._ Get thee to a terminal
+_Step 3._ Get these to a terminal
 
     cd ChicagoBoss
     # if you downloaded from GitHub...
