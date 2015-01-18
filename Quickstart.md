@@ -1,5 +1,5 @@
 _Step 1._ Install Erlang 
-* (e.g. from [erlang.org](https://www.erlang-solutions.com/downloads/download-erlang-otp) - CB requires R15B03 or better to compile, though Chicago Boss does not work with Erlang R16B03 due to an error in erl_syntax)
+* (e.g. from [erlang.org](https://www.erlang-solutions.com/downloads/download-erlang-otp) - CB requires R16B or better to compile, though Chicago Boss does not work with Erlang R16B03 due to an error in erl_syntax)
 * Using kerl [https://github.com/spawngrid/kerl](https://github.com/spawngrid/kerl)
 Please read kerl documents for easy setup and maintenance
 
