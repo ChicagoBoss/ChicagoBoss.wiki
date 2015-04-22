@@ -495,7 +495,7 @@ Voters = boss_db:find(voter, []),
 {ok, [{voters, Voters}]}.
 </pre>
 
-<p>To render the associated template, the controller function needs to return <span class="code">{ok, Variables}</span>, where <span class="code">Variables</span> is a proplist that gets passed to the template file. You can return other values in order to perform a redirect, set HTTP headers, or report an error. We'll get to some of those, or you can read about controller return values in the <a href="http://www.chicagoboss.org/api.html">Chicago Boss API docs</a>. For now, we just want a single variable called "voters" which will contain the list we get from the database.</p>
+<p>To render the associated template, the controller function needs to return <span class="code">{ok, Variables}</span>, where <span class="code">Variables</span> is a proplist that gets passed to the template file. You can return other values in order to perform a redirect, set HTTP headers, or report an error. We'll get to some of those, or you can read about controller return values in the <a href="http://www.chicagoboss.org/doc/api.html">Chicago Boss API docs</a>. For now, we just want a single variable called "voters" which will contain the list we get from the database.</p>
 
 <a name="all-together"></a>
 <h4>II.6.4. All Together Now</h4>
@@ -992,7 +992,7 @@ rss('GET', []) ->
 
 </pre>
 
-<p>Internally, dates are stored as integers, so we want to sort numerically (i.e. <span class="code">num_descending</span>). This is the most complicated call to <span class="code">boss_db:find</span> that we've yet seen, but you can find the full documentation for it over in the <a href="http://www.chicagoboss.org/api.html">Chicago Boss API docs</a>.</p>
+<p>Internally, dates are stored as integers, so we want to sort numerically (i.e. <span class="code">num_descending</span>). This is the most complicated call to <span class="code">boss_db:find</span> that we've yet seen, but you can find the full documentation for it over in the <a href="http://www.chicagoboss.org/doc/api.html">Chicago Boss API docs</a>.</p>
 
 <p>Point your browser over to the new RSS feed to see what it looks like:</p>
 
@@ -1008,7 +1008,7 @@ rss('GET', []) ->
 
 <p>Done!</p>
 
-<p>You're on your own now, kid. To see the (growing) list of other things you can do with Boss, check out the <a href="http://www.chicagoboss.org/api.html">Chicago Boss API docs</a>, and if you want to connect with other Boss users, be sure to join the <a href="http://groups.google.com/group/chicagoboss">Chicago Boss mailing list</a>.</p>
+<p>You're on your own now, kid. To see the (growing) list of other things you can do with Boss, check out the <a href="http://www.chicagoboss.org/doc/api.html">Chicago Boss API docs</a>, and if you want to connect with other Boss users, be sure to join the <a href="http://groups.google.com/group/chicagoboss">Chicago Boss mailing list</a>.</p>
 
 <h2>Part III. The Future Of Chicago Boss</h2>
 
