@@ -13,7 +13,7 @@ All configuration takes place in <code>boss.config</code> in your project direct
 
 </code> 
 * **base_url** - The base URL of the application. Defaults to "/".
-* **domains** - A list of domains that this application will serve. Defaults to <code>all</code> [[Example|domains_example]]
+* **domains** - A list of domains that this application will serve. Defaults to <code>all</code> [[Example|Domains-example]]
 
 The rest of the configuration options go in the <code>boss</code> config stanza. These include:
 
