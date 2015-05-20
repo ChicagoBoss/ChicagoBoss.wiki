@@ -91,11 +91,11 @@ There are several configurations to install from source on mac. It's probably be
 
 <p><em>Windows:</em></p>
 
-<p>Chicago Boss works on Windows when you follow <a href="https://github.com/evanmiller/ChicagoBoss/wiki/Windows-instructions">Windows instructions</a>. </p>
+<p>Chicago Boss works on Windows when you follow <a href="https://github.com/ChicagoBoss/ChicagoBoss/wiki/Windows-instructions">Windows instructions</a>. </p>
 
 <h3>II.3. Database options</h3>
 
-<p>For this tutorial, we'll use an in-memory database, so there's nothing to install. When you want to get serious, check out <a href="#meet-tyrant">Appendix A: Meet The Tyrant</a>. For a list of all available databases, visit GitHub repository of <a href="https://github.com/evanmiller/boss_db/tree/master/src/db_adapters">Boss DB adapters</a>.</p>
+<p>For this tutorial, we'll use an in-memory database, so there's nothing to install. When you want to get serious, check out <a href="#meet-tyrant">Appendix A: Meet The Tyrant</a>. For a list of all available databases, visit GitHub repository of <a href="https://github.com/ChicagoBoss/boss_db/tree/master/src/db_adapters">Boss DB adapters</a>.</p>
 
 <a name="my-first-boss"></a>
 <h3>II.4. My First Boss</h3>
@@ -103,7 +103,7 @@ There are several configurations to install from source on mac. It's probably be
 <p>We're finally ready to have some fun. First, download Chicago Boss, untar, and cd:</p>
 
 <pre>
-wget https://github.com/downloads/evanmiller/ChicagoBoss/ChicagoBoss-0.7.2.tar.gz
+wget https://github.com/downloads/ChicagoBoss/ChicagoBoss/ChicagoBoss-0.7.2.tar.gz
 tar xzf ChicagoBoss-0.7.2.tar.gz
 cd ChicagoBoss-0.7.2
 </pre>
@@ -320,7 +320,7 @@ ok
 
 <p>The first is the <span class="code">/admin</span> interface. <span class="code">/admin</span> lets you do the same things we were doing in the shell, but through a web interface. It used to be included by default with every ChicagoBoss installation and now it comes as a separate application that can be installed along side ChicagoBoss.</p>
 
-<p>Download ChicagoBoss Administration application from GitHub https://github.com/evanmiller/cb_admin to reside in the same parent directory that ChicagoBoss and "evening" source code is:</p>
+<p>Download ChicagoBoss Administration application from GitHub https://github.com/ChicagoBoss/cb_admin to reside in the same parent directory that ChicagoBoss and "evening" source code is:</p>
 
 <p>
 |-ChicagoBoss<br/>
@@ -329,7 +329,7 @@ ok
 </p>
 
 <pre>
-git clone git://github.com/evanmiller/cb_admin.git
+git clone git://github.com/ChicagoBoss/cb_admin.git
 cd cb_admin
 ./rebar compile
 </pre>
