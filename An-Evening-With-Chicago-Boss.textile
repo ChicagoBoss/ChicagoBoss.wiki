@@ -103,12 +103,12 @@ There are several configurations to install from source on mac. It's probably be
 <p>We're finally ready to have some fun. First, download Chicago Boss, untar, and cd:</p>
 
 <pre>
-wget https://github.com/downloads/ChicagoBoss/ChicagoBoss/ChicagoBoss-0.7.2.tar.gz
-tar xzf ChicagoBoss-0.7.2.tar.gz
-cd ChicagoBoss-0.7.2
+wget https://github.com/ChicagoBoss/ChicagoBoss/archive/v0.8.15.tar.gz
+tar xzf v0.8.15.tar.gz
+cd ChicagoBoss-0.8.15
 </pre>
 
-<p>The way things are in Chicago Boss 0.7.2 is that you need to build Chicago Boss first and then create a new project that will host your code.</p>
+<p>The way things are in Chicago Boss 0.8.15 is that you need to build Chicago Boss first and then create a new project that will host your code.</p>
 
 <p>To build Chicago Boss and create a new project:</p>
 
