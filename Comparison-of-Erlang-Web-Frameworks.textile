@@ -28,7 +28,7 @@ h2. Features
 |Admin interface        |y|-|y|-|y|
 |Automatic recompile    |y|-|y|y|y|
 |Framework for
-functional tests        |y|-|-|-|-|
+functional tests        |y|-|-|y|-|
 |\8.PRODUCTION|
 |Error logging          |y|y|y|y|y|
 |Hot code upgrades      |y|-|y|y|y|
