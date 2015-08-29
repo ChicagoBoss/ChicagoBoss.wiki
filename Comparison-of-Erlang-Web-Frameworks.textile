@@ -101,7 +101,7 @@ h2. Maturity
 ||_.Chicago Boss|_."Erlang Web":https://github.com/esl/erlang-web|_."N2O":http://synrc.com/apps/n2o|_."Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
 |\8.PROJECT|
 |# Code commits|"~1000":http://github.com/evanmiller/ChicagoBoss/commits/master|"~720":http://bitbucket.org/etc/erlang-web/|"~1311":https://github.com/synrc/n2o/commits/master|"~1000":https://github.com/nitrogen/nitrogen/commits/master|"~4500":https://github.com/zotonic/zotonic|
-|# Contributors|23|?|39|33|32|
+|# Contributors|23|?|39|70|32|
 |# List subscribers|"~80":http://groups.google.com/group/chicagoboss|?|"~74":http://gitter.im/synrc/n2o|"~509":http://groups.google.com/group/nitrogenweb|"~350":http://groups.google.com/group/zotonic-users|
 |Bug tracker?|"yes":/projects/chicagoboss/issues|"yes":http://sourceforge.net/tracker/?group_id=231549|"yes":https://github.com/synrc/n2o/issues|"yes":https://github.com/nitrogen/nitrogen/issues|"yes":https://github.com/zotonic/zotonic/issues|
 |\8.HISTORY|
