@@ -51,7 +51,7 @@ h2. More Features
 |JavaScript generation      |-|-|y|y|y|
 |JSON generation      |y|-|y|y|y|
 |Built-in Comet       |y|-|y|y|y|
-|Built-in Websocket   |y|-|y|-|y|
+|Built-in Websocket   |y|-|y|y|y|
 |JS form validation   |-|-|y|y|y|
 |Server form validation|-|-|y|y|y|
 |\8.MOBILE|
