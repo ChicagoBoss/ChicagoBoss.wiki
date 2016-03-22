@@ -72,6 +72,6 @@ It simply can't be done!
 
 Furthermore, you can hot code reload by performing two and a half simple extra steps:
 
-    0.5) Upload new the code
+    0.5) Upload the new code
     1) ./rebar compile
     2) ./init.sh reload
