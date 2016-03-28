@@ -3,7 +3,7 @@ h1. Comparison of Erlang Web Frameworks
 Actively maintained:
 
  * ChicagoBoss
- * N2O
+ * "N2O":http://synrc.com/apps/n2o/doc/web/
  * Nitrogen
  * Zotonic
 
