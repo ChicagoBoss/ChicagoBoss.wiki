@@ -28,7 +28,7 @@ h2. Features
 |Admin interface        |y|-|y|-|y|
 |Automatic recompile    |y|-|y|y|y|
 |Framework for
-functional tests        |y|-|-|y|-|
+functional tests        |y|-|-|y|y|
 |\8.PRODUCTION|
 |Error logging          |y|y|y|y|y|
 |Hot code upgrades      |y|-|y|y|y|
@@ -54,9 +54,6 @@ h2. More Features
 |Built-in Websocket   |y|-|y|y|y|
 |JS form validation   |-|-|y|y|y|
 |Server form validation|-|-|y|y|y|
-|\8.MOBILE|
-|User agent categorization|-|-|-|-|y|
-|User agent specific templates|-|-|-|-|y|
 |\8.OTHER|
 |Module system           |-|-|y|-|y|
 |Virtual Hosts           |-|-|-|-|y|
@@ -100,11 +97,11 @@ h2. Maturity
 
 ||_.Chicago Boss|_."Erlang Web":https://github.com/esl/erlang-web|_."N2O":http://synrc.com/apps/n2o|_."Nitrogen":http://nitrogenproject.com/|_."Zotonic":http://zotonic.com/|
 |\8.PROJECT|
-|# Code commits|"~1900":http://github.com/evanmiller/ChicagoBoss/commits/master|"~720":http://bitbucket.org/etc/erlang-web/|"~1609":https://github.com/synrc/n2o/commits/master|"~2300":https://github.com/nitrogen/nitrogen/commits/master|"~5500":https://github.com/zotonic/zotonic|
+|# Code commits|"~1900":http://github.com/evanmiller/ChicagoBoss/commits/master|"~720":http://bitbucket.org/etc/erlang-web/|"~1609":https://github.com/synrc/n2o/commits/master|"~2300":https://github.com/nitrogen/nitrogen/commits/master|"~6250":https://github.com/zotonic/zotonic|
 |# Contributors|23|?|39|"70":https://github.com/nitrogen/nitrogen/blob/master/THANKS.markdown|32|
 |# List subscribers|"~550":http://groups.google.com/group/chicagoboss|?|"~74":http://gitter.im/synrc/n2o|"~500":http://groups.google.com/group/nitrogenweb|"~350":http://groups.google.com/group/zotonic-users|
 |Bug tracker?|"yes":/projects/chicagoboss/issues|"yes":http://sourceforge.net/tracker/?group_id=231549|"yes":https://github.com/synrc/n2o/issues|"yes":https://github.com/nitrogen/nitrogen/issues|"yes":https://github.com/zotonic/zotonic/issues|
 |\8.HISTORY|
 |First release |2010|2008|2013|2008|2009|
-|Latest release|2015|2013|2016|2015|2015|
-|Newest version|"0.8.16":http://chicagoboss.org/download.htm|1.4.1|"3.3":https://github.com/synrc/n2o/releases|"2.3.1":http://nitrogenproject.com/downloads|"0.13.2":http://zotonic.com/download|
+|Latest release|2015|2013|2016|2015|2016|
+|Newest version|"0.8.16":http://chicagoboss.org/download.htm|1.4.1|"3.3":https://github.com/synrc/n2o/releases|"2.3.1":http://nitrogenproject.com/downloads|"0.18.0":http://zotonic.com/download|
