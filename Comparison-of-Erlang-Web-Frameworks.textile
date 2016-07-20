@@ -5,7 +5,7 @@ Actively maintained:
  * ChicagoBoss
  * "N2O":http://synrc.com/apps/n2o/doc/web/
  * Nitrogen
- * Zotonic
+ * "Zotonic":http://zotonic.com/
 
 No longer maintained:
 
