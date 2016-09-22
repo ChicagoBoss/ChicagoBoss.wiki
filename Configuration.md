@@ -27,7 +27,7 @@ The rest of the configuration options go in the <code>boss</code> config stanza.
 
 ## Cache
 
-* **cache_adapter** - The cache adapter to use. Currently the only valid value is memcached_bin.
+* **cache_adapter** - The cache adapter to use. Currently the valid values are: memcached_bin, redis, ets.
 * **cache_enable** - Whether to enable the cache. Defaults to _false_.
 * **cache_servers** - A list of cache servers ({Host, Port, PoolSize}). Defaults to [{"localhost", 11211, 1}]. 
 * **cache_exp_time** - The maximum time to keep a cache entry, in seconds. Defaults to 60.
