@@ -105,4 +105,4 @@ h2. Maturity
 |\8.HISTORY|
 |First release |2010|2008|2013|2008|2009|
 |Latest release|2017|2013|2019|2015|2017|
-|Newest version|"0.9-beta1":http://chicagoboss.org/download.htm|1.4.1|"6.7":https://github.com/synrc/mqtt/releases|"2.3.1":http://nitrogenproject.com/downloads|"0.25.0":http://zotonic.com/download|
+|Newest version|"0.9-beta1":http://chicagoboss.org/download.htm|1.4.1|"6.7":https://github.com/synrc/n2o/releases|"2.3.1":http://nitrogenproject.com/downloads|"0.25.0":http://zotonic.com/download|
